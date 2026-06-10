@@ -1,0 +1,748 @@
+/* ============================================
+   QualityBilling Solutions Page — CSS
+   Light, clean, compressed bento layout
+   ============================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-bg: #f8f8fc;
+  --color-surface: #ffffff;
+  --color-border: #e8e8f0;
+  --color-text-primary: #0f0f1a;
+  --color-text-secondary: #6b6b80;
+  --color-text-muted: #a0a0b2;
+  --color-accent: #4f46e5;
+  --color-accent-light: #ede9fe;
+  --color-accent-hover: #4338ca;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --font-display: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
+  --shadow-card-hover: 0 4px 20px rgba(79,70,229,0.12), 0 1px 3px rgba(0,0,0,0.08);
+
+  --transition: all 0.25s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--color-bg);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ============================================
+   ROOT
+   ============================================ */
+
+.qbs-root {
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+
+.qbs-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.qbs-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.qbs-logo-icon {
+  font-size: 1.4rem;
+  color: var(--color-accent);
+  line-height: 1;
+}
+
+.qbs-logo-text {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--color-text-primary);
+}
+
+.qbs-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.qbs-nav-links a {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.qbs-nav-links a:hover {
+  color: var(--color-accent);
+}
+
+.qbs-nav-cta {
+  background: var(--color-accent) !important;
+  color: #fff !important;
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  font-weight: 600 !important;
+}
+
+.qbs-nav-cta:hover {
+  background: var(--color-accent-hover) !important;
+}
+
+/* ============================================
+   HEADER / HERO
+   ============================================ */
+
+.qbs-header {
+  background: linear-gradient(160deg, #ffffff 0%, #f4f3ff 50%, #eef2ff 100%);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.qbs-hero {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 4rem 2rem 3rem;
+  text-align: center;
+}
+
+.qbs-hero-badge {
+  display: inline-block;
+  background: var(--color-accent-light);
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.9rem;
+  border-radius: 99px;
+  border: 1px solid #c7d2fe;
+  margin-bottom: 1.25rem;
+}
+
+.qbs-hero-title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+  margin-bottom: 1rem;
+}
+
+.qbs-hero-accent {
+  color: var(--color-accent);
+  position: relative;
+}
+
+.qbs-hero-sub {
+  font-size: 1.05rem;
+  color: var(--color-text-secondary);
+  max-width: 520px;
+  margin: 0 auto 2rem;
+  line-height: 1.65;
+}
+
+.qbs-hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+
+.qbs-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.65rem 1.4rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+  box-shadow: 0 2px 8px rgba(79,70,229,0.25);
+}
+
+.qbs-btn-primary:hover {
+  background: var(--color-accent-hover);
+  box-shadow: 0 4px 16px rgba(79,70,229,0.35);
+  transform: translateY(-1px);
+}
+
+.qbs-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.65rem 1.2rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--color-border);
+  cursor: pointer;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.qbs-btn-ghost:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.qbs-btn-lg {
+  padding: 0.85rem 1.8rem;
+  font-size: 1rem;
+}
+
+/* ============================================
+   STATS STRIP
+   ============================================ */
+
+.qbs-stats-strip {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+
+.qbs-stat {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-right: 1px solid var(--color-border);
+}
+
+.qbs-stat:last-child {
+  border-right: none;
+}
+
+.qbs-stat-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.qbs-stat-label {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  text-align: center;
+}
+
+/* ============================================
+   SECTION
+   ============================================ */
+
+.qbs-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+.qbs-section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: 0.6rem;
+}
+
+.qbs-section-title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-text-primary);
+  margin-bottom: 0.6rem;
+  line-height: 1.15;
+}
+
+.qbs-section-sub {
+  font-size: 0.95rem;
+  color: var(--color-text-secondary);
+  max-width: 480px;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+/* ============================================
+   BENTO GRID
+   ============================================ */
+
+.qbs-bento {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-auto-rows: minmax(200px, auto);
+  gap: 1rem;
+}
+
+/* Card base */
+.qbs-card {
+  background: var(--card-bg, #f5f5ff);
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: var(--transition);
+  box-shadow: var(--shadow-card);
+  cursor: default;
+}
+
+.qbs-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-2px);
+  border-color: rgba(79,70,229,0.15);
+}
+
+.qbs-card-inner {
+  padding: 1.25rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Card sizes → grid spans */
+.qbs-card--large {
+  grid-column: span 5;
+}
+
+.qbs-card--medium {
+  grid-column: span 4;
+}
+
+.qbs-card--small {
+  grid-column: span 3;
+}
+
+/* Card top row */
+.qbs-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
+}
+
+.qbs-card-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.qbs-card-tag {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  background: rgba(255,255,255,0.7);
+  padding: 0.2rem 0.5rem;
+  border-radius: 99px;
+  border: 1px solid rgba(0,0,0,0.07);
+}
+
+/* SVG illustration area */
+.qbs-card-visual {
+  width: 100%;
+  flex-shrink: 0;
+  margin: 0.25rem 0;
+}
+
+.qbs-card-visual svg {
+  width: 100%;
+  height: auto;
+  max-height: 70px;
+  border-radius: 6px;
+}
+
+.qbs-card-visual-placeholder {
+  font-size: 2rem;
+  text-align: center;
+  padding: 0.75rem 0;
+  opacity: 0.3;
+}
+
+/* Card text */
+.qbs-card-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-top: 0.25rem;
+}
+
+.qbs-card-desc {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+  flex: 1;
+}
+
+.qbs-card-footer {
+  margin-top: 0.5rem;
+}
+
+.qbs-card-link {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.qbs-card-link:hover {
+  text-decoration: underline;
+}
+
+/* ============================================
+   METRICS SECTION
+   ============================================ */
+
+.qbs-metrics-section {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.qbs-metrics-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.qbs-checklist {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.qbs-checklist li {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.qbs-metrics-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.qbs-metric-card {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 1.25rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.qbs-metric-card:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 4px 16px rgba(79,70,229,0.1);
+}
+
+.qbs-metric-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+
+.qbs-metric-label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+/* ============================================
+   CTA SECTION
+   ============================================ */
+
+.qbs-cta-section {
+  background: linear-gradient(135deg, #4f46e5 0%, #6d28d9 100%);
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.qbs-cta-inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.qbs-cta-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  color: rgba(255,255,255,0.9);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.9rem;
+  border-radius: 99px;
+  border: 1px solid rgba(255,255,255,0.2);
+  margin-bottom: 1rem;
+}
+
+.qbs-cta-title {
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.75rem;
+  line-height: 1.15;
+}
+
+.qbs-cta-sub {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.75);
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.qbs-cta-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.qbs-cta-section .qbs-btn-primary {
+  background: #fff;
+  color: var(--color-accent);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.qbs-cta-section .qbs-btn-primary:hover {
+  background: #f0f0ff;
+}
+
+.qbs-cta-section .qbs-btn-ghost {
+  border-color: rgba(255,255,255,0.35);
+  color: rgba(255,255,255,0.9);
+}
+
+.qbs-cta-section .qbs-btn-ghost:hover {
+  border-color: rgba(255,255,255,0.7);
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+
+.qbs-footer {
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: 1.5rem;
+}
+
+.qbs-footer-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.qbs-footer-copy {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+/* ============================================
+   SCROLL TO TOP BUTTON
+   ============================================ */
+
+.qbs-scroll-top {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 40px;
+  height: 40px;
+  background: var(--color-accent);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease;
+  z-index: 999;
+  box-shadow: 0 4px 14px rgba(79,70,229,0.35);
+}
+
+.qbs-scroll-top:hover {
+  background: var(--color-accent-hover);
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+@media (max-width: 900px) {
+  .qbs-bento {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .qbs-card--large {
+    grid-column: span 6;
+  }
+
+  .qbs-card--medium {
+    grid-column: span 3;
+  }
+
+  .qbs-card--small {
+    grid-column: span 3;
+  }
+
+  .qbs-metrics-inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .qbs-stats-strip {
+    flex-wrap: wrap;
+  }
+
+  .qbs-stat {
+    flex: 1 1 45%;
+    border-bottom: 1px solid var(--color-border);
+  }
+}
+
+@media (max-width: 580px) {
+  .qbs-nav {
+    padding: 0.75rem 1rem;
+  }
+
+  .qbs-nav-links a:not(.qbs-nav-cta) {
+    display: none;
+  }
+
+  .qbs-hero {
+    padding: 2.5rem 1rem 2rem;
+  }
+
+  .qbs-hero-title {
+    font-size: 2rem;
+  }
+
+  .qbs-bento {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .qbs-card--large,
+  .qbs-card--medium,
+  .qbs-card--small {
+    grid-column: span 1;
+  }
+
+  .qbs-section {
+    padding: 2.5rem 1rem;
+  }
+
+  .qbs-metrics-inner {
+    padding: 2.5rem 1rem;
+  }
+
+  .qbs-metrics-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .qbs-stat {
+    flex: 1 1 100%;
+  }
+
+  .qbs-footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* ============================================
+   REDUCED MOTION
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .qbs-card,
+  .qbs-btn-primary,
+  .qbs-btn-ghost,
+  .qbs-scroll-top {
+    transition: none;
+  }
+}
