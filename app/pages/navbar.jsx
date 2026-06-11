@@ -95,7 +95,7 @@ const Navbar = () => {
              
               
           <Link href="/" className="qb-nav-link">Home</Link>
-          <Link href="/about" className="qb-nav-link">About</Link>
+          <Link href="/aboutqualitybilling" className="qb-nav-link">About Quality Billing</Link>
            
          
 
