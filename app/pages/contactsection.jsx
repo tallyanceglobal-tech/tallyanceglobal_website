@@ -141,7 +141,7 @@ const ContactSection = () => {
             marginBottom: 14,
           }}>
             Let's talk<br />
-            <span style={{ color: '#1a5c4e' }}>billing.</span>
+            
           </h2>
 
           <p style={{

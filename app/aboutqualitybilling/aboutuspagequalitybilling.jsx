@@ -2,7 +2,7 @@
 import { useEffect, useRef } from 'react'
 import '../aboutqualitybilling/designaboutuspage.css'
 import Footer from '../pages/footersection'
-// import Navbar from '../pages/navbar'
+import Navbar from '../pages/navbar'
 
 /* ── Scroll-reveal hook ── */
 const useReveal = () => {
@@ -96,7 +96,7 @@ const QualityBillingAboutPage = () => {
 
   return (
     <div className="ab-page" style={{ fontFamily: "'Inter', sans-serif" }}>
-{/* <Navbar/> */}
+<Navbar/>
       {/* ── HERO ── */}
       <section className="ab-hero">
         <div className="ab-hero-grid" />

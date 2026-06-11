@@ -165,12 +165,12 @@ const LandingPage = () => {
             <a href="#" className="qb-cta-ghost">Request a Demo →</a>
           </div>
 
-          <div className="qb-trusted">
+          {/* <div className="qb-trusted">
             <span className="qb-trusted-lbl">Trusted by</span>
             {['NucleoStack', 'Kira SaaS', 'Vortex.io', 'Orbix Labs', 'GridBase'].map((n) => (
               <span className="qb-chip" key={n}>{n}</span>
             ))}
-          </div>
+          </div> */}
         </div>
 
         <div className="qb-hero-right">

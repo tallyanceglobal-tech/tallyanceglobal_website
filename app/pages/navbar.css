@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ─────────────────────────────────────────────────────────────────
+   NAVBAR.CSS  —  standalone styles for <Navbar /> only.
+   No :root dark-mode defaults here. The navbar reads its own
+   --nb-* variables so it never overrides a host page's palette.
+   ───────────────────────────────────────────────────────────────── */
+
+/* ── Navbar-scoped tokens (dark appearance by default) ── */
+.qb-nav,
+.qb-mobile {
+  --nb-teal:          #4ecdc4;
+  --nb-teal-dim:      rgba(78,205,196,0.09);
+  --nb-teal-border:   rgba(78,205,196,0.22);
+  --nb-nav-bg:        rgba(15,17,23,0.88);
+  --nb-border:        rgba(255,255,255,0.07);
+  --nb-surface2:      rgba(255,255,255,0.05);
+  --nb-muted:         #8b92a9;
+  --nb-white:         #ffffff;
+  --nb-logo-color:    #ffffff;
+  --nb-drop-bg:       #ffffff;
+  --nb-drop-border:   rgba(0,0,0,0.08);
+  --nb-drop-shadow:   0 20px 60px rgba(0,0,0,0.35);
+  --nb-drop-title:    #4ecdc4;
+  --nb-drop-divider:  #f0f0f0;
+  --nb-drop-icon-bg:  rgba(78,205,196,0.12);
+  --nb-drop-label:    #1a1d28;
+  --nb-drop-hover:    rgba(78,205,196,0.09);
+  --nb-mob-bg:        #0f1117;
+  --nb-mob-link:      #8b92a9;
+  --nb-ham-line:      #ffffff;
+  --nb-btn-ghost-txt: #ffffff;
+  --nb-btn-ghost-bg:  rgba(255,255,255,0.07);
+  --nb-btn-ghost-bdr: rgba(255,255,255,0.12);
+  --nb-toggle-bg:     rgba(255,255,255,0.07);
+  --nb-toggle-border: rgba(255,255,255,0.15);
+  --nb-toggle-icon:   #8b92a9;
+  --nb-font:          'Inter', sans-serif;
+}
+
+/* ── NAVBAR ── */
+.qb-nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 300;
+  height: 62px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 48px;
+  background: var(--nb-nav-bg);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--nb-border);
+  transition: background 0.35s, border-color 0.35s;
+  font-family: var(--nb-font);
+}
+
+.qb-logo {
+  display: flex; align-items: center; gap: 9px;
+  text-decoration: none; flex-shrink: 0;
+}
+.qb-logo-mark {
+  width: 30px; height: 30px; border-radius: 7px;
+  background: #ffffff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 13px; color: #0f1117;
+  letter-spacing: -0.5px; flex-shrink: 0;
+  overflow: hidden;
+}
+.qb-logo-text {
+  font-weight: 700; font-size: 1rem;
+  color: var(--nb-logo-color);
+  letter-spacing: -0.02em;
+  font-family: var(--nb-font);
+}
+.qb-logo-text span { color: var(--nb-teal); }
+
+.qb-nav-links {
+  display: flex; align-items: center; gap: 2px;
+}
+
+.qb-nav-link {
+  display: flex; align-items: center; gap: 5px;
+  padding: 7px 13px;
+  font-size: 0.84rem; font-weight: 500;
+  color: var(--nb-muted);
+  border-radius: 7px; cursor: pointer;
+  text-decoration: none;
+  background: none; border: none;
+  font-family: var(--nb-font);
+  white-space: nowrap;
+  transition: color 0.15s, background 0.15s;
+}
+.qb-nav-link:hover  { color: var(--nb-white); background: var(--nb-surface2); }
+.qb-nav-link.active { color: var(--nb-white); background: var(--nb-surface2); }
+.qb-nav-link svg {
+  width: 13px; height: 13px; flex-shrink: 0;
+  transition: transform 0.22s;
+}
+.qb-nav-link.open svg { transform: rotate(180deg); }
+
+.qb-nav-right { display: flex; align-items: center; gap: 8px; }
+
+/* ── Theme toggle ── */
+.qb-theme-toggle {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: var(--nb-toggle-bg);
+  border: 1px solid var(--nb-toggle-border);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: background 0.2s, border-color 0.2s;
+  font-size: 16px; flex-shrink: 0;
+}
+.qb-theme-toggle:hover { background: var(--nb-surface2); }
+
+/* ── Ghost / main buttons in nav ── */
+.qb-btn-ghost {
+  padding: 8px 18px; font-size: 0.84rem; font-weight: 500;
+  color: var(--nb-btn-ghost-txt);
+  background: var(--nb-btn-ghost-bg);
+  border: 1px solid var(--nb-btn-ghost-bdr);
+  border-radius: 100px; cursor: pointer;
+  text-decoration: none; font-family: var(--nb-font);
+  transition: background 0.15s, color 0.3s;
+}
+.qb-btn-ghost:hover { background: var(--nb-surface2); }
+
+.qb-btn-main {
+  padding: 9px 20px; font-size: 0.84rem; font-weight: 600;
+  color: #0f1117; background: var(--nb-teal);
+  border: none; border-radius: 100px; cursor: pointer;
+  text-decoration: none; font-family: var(--nb-font);
+  transition: opacity 0.15s, transform 0.12s;
+}
+.qb-btn-main:hover { opacity: 0.88; transform: translateY(-1px); }
+
+/* ── MEGA DROPDOWN ── */
+.qb-drop-wrap { position: relative; }
+
+.qb-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 50%; transform: translateX(-50%);
+  width: 660px;
+  background: var(--nb-drop-bg);
+  border-radius: 16px;
+  border: 1px solid var(--nb-drop-border);
+  box-shadow: var(--nb-drop-shadow);
+  padding: 20px 18px 16px;
+  z-index: 500;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  animation: nb-dropIn 0.18s ease;
+}
+
+@keyframes nb-dropIn {
+  from { opacity: 0; transform: translateX(-50%) translateY(-8px); }
+  to   { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.qb-drop-title {
+  grid-column: 1 / -1;
+  font-size: 0.62rem; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--nb-drop-title);
+  margin-bottom: 6px; padding-bottom: 10px;
+  border-bottom: 1px solid var(--nb-drop-divider);
+  font-family: var(--nb-font);
+}
+
+.qb-drop-item {
+  display: flex; align-items: center; gap: 9px;
+  padding: 9px 10px; border-radius: 9px;
+  cursor: pointer; text-decoration: none;
+  transition: background 0.12s;
+}
+.qb-drop-item:hover { background: var(--nb-drop-hover); }
+
+.qb-drop-icon {
+  width: 32px; height: 32px; border-radius: 8px;
+  background: var(--nb-drop-icon-bg);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; flex-shrink: 0;
+  transition: background 0.15s;
+}
+.qb-drop-item:hover .qb-drop-icon { background: var(--nb-teal-dim); }
+
+.qb-drop-label {
+  font-size: 0.76rem; font-weight: 500;
+  color: var(--nb-drop-label);
+  line-height: 1.3;
+  font-family: var(--nb-font);
+}
+
+/* ── HAMBURGER ── */
+.qb-ham {
+  display: none; flex-direction: column; gap: 5px;
+  cursor: pointer; background: none; border: none; padding: 6px;
+}
+.qb-ham span {
+  display: block; width: 21px; height: 2px;
+  background: var(--nb-ham-line); border-radius: 2px;
+  transition: all 0.25s;
+}
+.qb-ham.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.qb-ham.open span:nth-child(2) { opacity: 0; }
+.qb-ham.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+/* ── MOBILE MENU ── */
+.qb-mobile {
+  display: none;
+  position: fixed; top: 62px; left: 0; right: 0; bottom: 0;
+  background: var(--nb-mob-bg); z-index: 250;
+  overflow-y: auto; padding: 20px 24px 40px;
+  font-family: var(--nb-font);
+}
+.qb-mobile.open { display: block; }
+
+.qb-mob-link {
+  display: block; padding: 11px 0;
+  font-size: 0.92rem; font-weight: 500;
+  color: var(--nb-mob-link);
+  border-bottom: 1px solid var(--nb-border);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+.qb-mob-link:hover { color: var(--nb-white); }
+
+.qb-mob-btns { margin-top: 24px; display: flex; flex-direction: column; gap: 10px; }
+
+/* Mobile CTA buttons — scoped so they don't affect the about page */
+.qb-mobile .qb-cta-main {
+  display: block; text-align: center; padding: 13px; border-radius: 10px;
+  font-size: 0.95rem; font-weight: 600; font-family: var(--nb-font);
+  color: #0f1117; background: var(--nb-teal);
+  border: none; text-decoration: none;
+  transition: opacity 0.15s;
+}
+.qb-mobile .qb-cta-main:hover { opacity: 0.88; }
+
+.qb-mobile .qb-cta-ghost {
+  display: block; text-align: center; padding: 12px; border-radius: 10px;
+  font-size: 0.95rem; font-weight: 500; font-family: var(--nb-font);
+  color: var(--nb-white);
+  background: var(--nb-btn-ghost-bg);
+  border: 1px solid var(--nb-btn-ghost-bdr);
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.qb-mobile .qb-cta-ghost:hover { background: var(--nb-surface2); }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 960px) {
+  .qb-nav { padding: 0 20px; }
+  .qb-nav-links { display: none; }
+  .qb-ham { display: flex; }
+}

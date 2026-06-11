@@ -2,8 +2,9 @@
 import { useState, useEffect, useRef } from 'react';
 import Image from "next/image";
 import Link from "next/link";
+import { useRouter, usePathname } from 'next/navigation';
 import logo from "../assests/newlogo.png";
-import '../pages/designlandingpage.css';
+import '../pages/navbar.css';
 
 /* ─── DATA ─── */
 const SERVICES = [
@@ -52,6 +53,8 @@ const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [dropOpen, setDropOpen] = useState(false);
   const dropRef = useRef(null);
+  const router = useRouter();
+  const pathname = usePathname();
 
   /* lock scroll when mobile menu open */
   useEffect(() => {
@@ -70,6 +73,43 @@ const Navbar = () => {
     return () => document.removeEventListener('mousedown', handler);
   }, []);
 
+  /* ── scroll to #contact, works on any page ── */
+  const scrollToContact = (e) => {
+    e.preventDefault();
+    setMenuOpen(false);
+
+    const doScroll = () => {
+      const el = document.getElementById('contact');
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    };
+
+    // If already on home page, just scroll directly
+    if (pathname === '/') {
+      doScroll();
+    } else {
+      // Navigate to home with hash; useEffect below handles the scroll
+      router.push('/#contact');
+    }
+  };
+
+  /* After navigating to /#contact from another page, scroll once rendered */
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (window.location.hash === '#contact') {
+      const timer = setTimeout(() => {
+        const el = document.getElementById('contact');
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          // Remove hash from URL bar without re-triggering scroll
+          window.history.replaceState(null, '', window.location.pathname);
+        }
+      }, 120);
+      return () => clearTimeout(timer);
+    }
+  }, [pathname]);
+
   return (
     <>
       {/* ── NAVBAR ── */}
@@ -87,17 +127,8 @@ const Navbar = () => {
         </Link>
 
         <div className="qb-nav-links">
-        &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-         &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-          &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-           &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-            &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
-             
-              
           <Link href="/" className="qb-nav-link">Home</Link>
           <Link href="/aboutqualitybilling" className="qb-nav-link">About Quality Billing</Link>
-           
-         
 
           {/* Solutions dropdown */}
           <div className="qb-drop-wrap" ref={dropRef}>
@@ -128,7 +159,11 @@ const Navbar = () => {
               </div>
             )}
           </div>
-           <Link href="/support" className="qb-nav-link">Support</Link>
+
+          {/* Support → scrolls to #contact section */}
+          <a href="#contact" className="qb-nav-link" onClick={scrollToContact}>
+            Support
+          </a>
         </div>
 
         <div className="qb-nav-right">
@@ -150,7 +185,12 @@ const Navbar = () => {
         <Link href="/"        className="qb-mob-link" onClick={() => setMenuOpen(false)}>Home</Link>
         <Link href="/about"   className="qb-mob-link" onClick={() => setMenuOpen(false)}>About</Link>
         <Link href="/careers" className="qb-mob-link" onClick={() => setMenuOpen(false)}>Careers</Link>
-        <Link href="/support" className="qb-mob-link" onClick={() => setMenuOpen(false)}>Support</Link>
+
+        {/* Support in mobile menu → same scroll behaviour */}
+        <a href="#contact" className="qb-mob-link" onClick={scrollToContact}>
+          Support
+        </a>
+
         <Link
           href="/qualitybillingsolutions"
           className="qb-mob-link"
@@ -159,8 +199,8 @@ const Navbar = () => {
           Solutions
         </Link>
         <div className="qb-mob-btns">
-          <Link href="#" className="qb-cta-main qb-mob-btn-main">Get Started Free</Link>
-          <Link href="#" className="qb-cta-ghost qb-mob-btn-ghost">Request a Demo</Link>
+          <Link href="#" className="qb-cta-main">Get Started Free</Link>
+          <Link href="#" className="qb-cta-ghost">Request a Demo</Link>
         </div>
       </div>
     </>
