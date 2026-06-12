@@ -2,7 +2,8 @@ import LandingPage from './pages/landingpage'
 import FeatureSection from './pages/featuressection'
 import TrustedSection from './pages/trustedsection'
 import Footer from './pages/footersection'
-import ContactSection from './pages/contactsection'
+import SocialProofSection from './pages/socialplatformsection'
+import BillingLifecycleSection from './pages/billinglifecycle'
  
 export default function Home() {
   return (
@@ -10,7 +11,10 @@ export default function Home() {
    <LandingPage/>
    <FeatureSection/>
    <TrustedSection/>
-   <ContactSection/>
+
+   <BillingLifecycleSection/>
+   <SocialProofSection/>
+    
    <Footer/>
    </>
   );

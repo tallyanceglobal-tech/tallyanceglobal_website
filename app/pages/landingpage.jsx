@@ -2,6 +2,7 @@
 import { useEffect } from 'react';
 import '../pages/designlandingpage.css';
 import Navbar from '../pages/navbar';
+import Link from 'next/link'
 
 /* ─── BACKGROUND DOTS ─── */
 const STAT_DOTS = Array.from({ length: 18 }, (_, i) => ({
@@ -161,8 +162,8 @@ const LandingPage = () => {
           </p>
 
           <div className="qb-cta-row">
-            <a href="#" className="qb-cta-main">Start for Free</a>
-            <a href="#" className="qb-cta-ghost">Request a Demo →</a>
+            <Link href="/contactsalesqualitybilling" className="qb-cta-main">Start for Free</Link>
+            <Link href="/contactsalesqualitybilling" className="qb-cta-ghost">Request a Demo →</Link>
           </div>
 
           {/* <div className="qb-trusted">

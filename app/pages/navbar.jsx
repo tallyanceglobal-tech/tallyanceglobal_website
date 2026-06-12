@@ -141,7 +141,7 @@ const Navbar = () => {
 
             {dropOpen && (
               <div className="qb-dropdown">
-                <div className="qb-drop-title">20 Core Billing Capabilities</div>
+                 
                 {SERVICES.map((s) => (
                   <Link
                     key={s.label}
@@ -160,10 +160,10 @@ const Navbar = () => {
             )}
           </div>
 
-          {/* Support → scrolls to #contact section */}
-          <a href="#contact" className="qb-nav-link" onClick={scrollToContact}>
-            Support
-          </a>
+          
+          <Link href="/contactsalesqualitybilling" className="qb-nav-link">
+  Support
+</Link>
         </div>
 
         <div className="qb-nav-right">
@@ -187,9 +187,9 @@ const Navbar = () => {
         <Link href="/careers" className="qb-mob-link" onClick={() => setMenuOpen(false)}>Careers</Link>
 
         {/* Support in mobile menu → same scroll behaviour */}
-        <a href="#contact" className="qb-mob-link" onClick={scrollToContact}>
+        <Link href="/contactsalesqualitybilling" className="qb-mob-link" onClick={scrollToContact}>
           Support
-        </a>
+        </Link>
 
         <Link
           href="/qualitybillingsolutions"

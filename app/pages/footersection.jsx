@@ -9,8 +9,8 @@ const Footer = () => {
     { label: 'Features', href: '/#features' },
     { label: 'About', href: '/#about' },
     { label: 'Why Trust Us', href: '/#why-us' },
-    { label: 'Support', href: '/#support' },
-    { label: 'Contact Us', href: '/#contact' },
+    { label: 'Support', href: '/contactsalesqualitybilling' },
+    { label: 'Contact Us', href: '/contactsalesqualitybilling' },
   ]
 
   const socials = [
@@ -209,8 +209,7 @@ const Footer = () => {
             {[
               { label: 'Privacy Policy', href: '/privacypolicy' },
               { label: 'Terms & Conditions', href: '/termsandconditions' },
-              { label: 'Cookie Policy', href: '#' },
-              { label: 'Data Processing', href: '#' },
+              { label: 'Cookie Policy', href: '/termsandconditions' },
             ].map((l) => (
               <Link
                 key={l.label}

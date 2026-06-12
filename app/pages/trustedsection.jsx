@@ -78,9 +78,7 @@ const TrustedSection = () => {
             Design, deploy, and iterate on any pricing model — flat rate, per-seat,
             usage-based, tiered, or hybrid — without touching your codebase.
           </div>
-          <div className="ts-cell-tag teal">
-            <span className="ts-cell-tag-dot" /> No-code config
-          </div>
+           
         </div>
 
         {/* Cell 2 — Subscription & Hybrid Billing */}
