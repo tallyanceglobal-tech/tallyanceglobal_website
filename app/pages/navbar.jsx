@@ -117,7 +117,7 @@ const Navbar = () => {
         <Link href="/" className="qb-logo">
           <div className="qb-logo-mark">
             <Image
-              src={logo}
+              src="/newlogo.png"
               alt="Quality Billing Logo"
               width={40}
               height={40}
