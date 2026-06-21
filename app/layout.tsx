@@ -14,7 +14,12 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Quality Billing",
-  description: "Quality Billing",
+  description: "Quality Billing - Revenue Cycle Management, Medical Billing, Coding & Healthcare Solutions",
+  icons: {
+    icon: "/favicon.ico",
+    shortcut: "/favicon.ico",
+    apple: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({

@@ -135,17 +135,23 @@
 .qb-dropdown {
   position: absolute;
   top: calc(100% + 10px);
-  left: 50%; transform: translateX(-50%);
-  width: 660px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 1050px; /* Increased from 660px */
+
   background: var(--nb-drop-bg);
   border-radius: 16px;
   border: 1px solid var(--nb-drop-border);
   box-shadow: var(--nb-drop-shadow);
-  padding: 20px 18px 16px;
+
+  padding: 24px;
   z-index: 500;
+
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 4px;
+  grid-template-columns: repeat(5, 1fr); /* 5 columns instead of 4 */
+  gap: 8px;
+
   animation: nb-dropIn 0.18s ease;
 }
 
@@ -250,4 +256,21 @@
   .qb-nav { padding: 0 20px; }
   .qb-nav-links { display: none; }
   .qb-ham { display: flex; }
+}
+
+
+
+
+
+.qb-drop-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #06b6d4;
+  background: rgba(6, 182, 212, 0.15);
+  border: 1px solid rgba(6, 182, 212, 0.3);
 }

@@ -1,7 +1,7 @@
 'use client'
 import { useEffect, useRef } from "react";
 import "../qualitybillingsolutions/designsolutionsage.css";
-import Navbar from '../pages/navbar'
+import NewNavbar from '../pages/newnavbar'
 import Footer from '../pages/footersection'
 
 const services = [
@@ -235,7 +235,7 @@ export default function QualitybillingsolutionsPage() {
 
   return (
     <div className="qbs-root" ref={topRef}>
-    <Navbar/>
+    <NewNavbar/>
       {/* HEADER */}
       <header className="qbs-header">
         

@@ -3,6 +3,8 @@ import { useEffect } from 'react';
 import '../pages/designlandingpage.css';
 import Navbar from '../pages/navbar';
 import Link from 'next/link'
+import Image from "next/image";
+import logo from '../assests/logo.jpeg'
 
 /* ─── BACKGROUND DOTS ─── */
 const STAT_DOTS = Array.from({ length: 18 }, (_, i) => ({
@@ -144,7 +146,37 @@ const LandingPage = () => {
       {/* ── HERO ── */}
       <section className="qb-hero">
 
+
         <div className="qb-hero-left">
+
+          {/* ── LOGO + NAME ── */}
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              gap: '10px',
+              marginBottom: '22px',
+            }}
+          >
+            <Image
+              src="/logo.jpeg"
+              alt="Quality Billing Logo"
+              width={40}
+              height={40}
+              style={{ borderRadius: '8px', flexShrink: 0 }}
+            />
+            <span
+              style={{
+                fontSize: '1.15rem',
+                fontWeight: 700,
+                letterSpacing: '-0.02em',
+                color: '#ffffff',
+              }}
+            >
+              Quality Billing
+            </span>
+          </div>
+
           <div className="qb-badge">
             <span className="qb-badge-dot" />
             Global Subscription Billing Platform

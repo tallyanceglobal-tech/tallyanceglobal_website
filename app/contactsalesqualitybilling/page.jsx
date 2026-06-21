@@ -1,10 +1,10 @@
 import ContactSection from '../pages/contactsection';
-import Navbar from '../pages/navbar'
+import NewNavbar from '../pages/newnavbar'
 import Footer from '../pages/footersection'
 export default function Page() {
   return (
     <>
-    <Navbar/>
+    <NewNavbar/>
       <ContactSection />
       <Footer/>
     </>
