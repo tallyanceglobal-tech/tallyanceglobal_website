@@ -3,7 +3,7 @@ import { useState, useEffect, useRef } from 'react';
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter, usePathname } from 'next/navigation';
-import logo from "../assests/newlogo.png";
+import logo from "../assests/tallyanceglobal-logo-white.png";
 import '../pages/navbar.css';
 import {
   RefreshCw,
@@ -158,20 +158,19 @@ const NewNavbar = () => {
       {/* ── NAVBAR ── */}
       <nav className="qb-nav">
         <Link href="/" className="qb-logo">
-          <div className="qb-logo-mark">
-            <Image
-              src={logo}
-              alt="Quality Billing Logo"
-              width={40}
-              height={40}
-            />
-          </div>
+          <Image
+            src={logo}
+            alt="Tallyance Global"
+            height={34}
+            className="qb-logo-img"
+            priority
+          />
           
         </Link>
 
         <div className="qb-nav-links">
           <Link href="/" className="qb-nav-link">Home</Link>
-          <Link href="/aboutqualitybilling" className="qb-nav-link">About Quality Billing</Link>
+          <Link href="/abouttallyanceglobal" className="qb-nav-link">About Tallyance Global</Link>
 
           {/* Solutions dropdown */}
           <div className="qb-drop-wrap" ref={dropRef}>
@@ -188,7 +187,7 @@ const NewNavbar = () => {
                 {SERVICES.map((s) => (
                   <Link
                     key={s.label}
-                    href="/qualitybillingsolutions"
+                    href="/tallyanceglobalsolutions"
                     className="qb-drop-item"
                     onClick={() => {
                       setDropOpen(false);
@@ -204,12 +203,12 @@ const NewNavbar = () => {
               </div>
             )}
           </div>
-           <Link href="/qualitybillingsolutions" className="qb-nav-link">
+           <Link href="/tallyanceglobalsolutions" className="qb-nav-link">
   Services
 </Link>
 
           
-          <Link href="/contactsalesqualitybilling" className="qb-nav-link">
+          <Link href="/contactsalestallyanceglobal" className="qb-nav-link">
   Support
 </Link>
         </div>
@@ -235,12 +234,12 @@ const NewNavbar = () => {
         <Link href="/careers" className="qb-mob-link" onClick={() => setMenuOpen(false)}>Careers</Link>
 
         {/* Support in mobile menu → same scroll behaviour */}
-        <Link href="/contactsalesqualitybilling" className="qb-mob-link" onClick={scrollToContact}>
+        <Link href="/contactsalestallyanceglobal" className="qb-mob-link" onClick={scrollToContact}>
           Support
         </Link>
 
         <Link
-          href="/qualitybillingsolutions"
+          href="/tallyanceglobalsolutions"
           className="qb-mob-link"
           onClick={() => setMenuOpen(false)}
         >

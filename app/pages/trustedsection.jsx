@@ -52,13 +52,13 @@ const TrustedSection = () => {
             Why Choose Us
           </div>
           <h2 className="ts-title">
-            Why trust <em>Quality Billing</em><br />
+            Why trust <em>Tallyance Global</em><br />
             with your business?
           </h2>
         </div>
         <div className="ts-header-right">
           <p className="ts-header-desc">
-            Quality Billing delivers the automation, flexibility, and global compliance infrastructure
+            Tallyance Global delivers the automation, flexibility, and global compliance infrastructure
             that modern businesses need — whether you're billing 100 customers or 10 million.
             Built to grow with you, not just work for you today.
           </p>
@@ -161,7 +161,7 @@ const TrustedSection = () => {
           <div className="ts-cell-icon">🏛️</div>
           <div className="ts-cell-title">Merchant of record — we own the liability</div>
           <div className="ts-cell-desc">
-            Quality Billing acts as the legal seller of record in every market.
+            Tallyance Global acts as the legal seller of record in every market.
             We handle regulatory audits, payment disputes, and compliance
             obligations — so your legal team doesn't have to.
           </div>
@@ -186,7 +186,7 @@ const TrustedSection = () => {
         <div className="ts-cell ts-cell-cta" ref={ref(8)}>
           <div className="ts-cta-label">Ready to switch?</div>
           <div className="ts-cta-text">
-            See Quality Billing<br />in action
+            See Tallyance Global<br />in action
           </div>
           <button className="ts-cta-btn">
             Tour the platform <span className="ts-cta-arrow">→</span>

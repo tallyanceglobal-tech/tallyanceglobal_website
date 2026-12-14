@@ -13,12 +13,12 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Quality Billing",
-  description: "Quality Billing - Revenue Cycle Management, Medical Billing, Coding & Healthcare Solutions",
+  title: "Tallyance Global",
+  description: "Tallyance Global - Revenue Cycle Management, Medical Billing, Coding & Healthcare Solutions",
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
-    apple: "/favicon.ico",
+    apple: "/icon-512.png",
   },
 };
 

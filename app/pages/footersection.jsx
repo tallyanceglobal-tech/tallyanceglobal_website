@@ -1,5 +1,7 @@
 'use client'
 import Link from 'next/link'
+import Image from 'next/image'
+import brandLogo from '../assests/tallyanceglobal-logo.png'
 
 const Footer = () => {
   const year = new Date().getFullYear()
@@ -9,8 +11,8 @@ const Footer = () => {
     { label: 'Features', href: '/#features' },
     { label: 'About', href: '/#about' },
     { label: 'Why Trust Us', href: '/#why-us' },
-    { label: 'Support', href: '/contactsalesqualitybilling' },
-    { label: 'Contact Us', href: '/contactsalesqualitybilling' },
+    { label: 'Support', href: '/contactsalestallyanceglobal' },
+    { label: 'Contact Us', href: '/contactsalestallyanceglobal' },
   ]
 
   const socials = [
@@ -80,18 +82,12 @@ const Footer = () => {
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
           {/* Logo */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '9px' }}>
-            <div
-              style={{
-                width: 30, height: 30, borderRadius: 7,
-                background: 'linear-gradient(135deg, #1a5c4e, #2a9d8a)',
-                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontWeight: 900, fontSize: 12, color: '#fff', letterSpacing: '-0.3px',
-                fontFamily: "'Inter', sans-serif",
-              }}
-            >QB</div>
-            <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#0d0f1a', letterSpacing: '-0.02em' }}>
-              Quality<span style={{ color: '#1a5c4e' }}>Billing</span>
-            </span>
+            <Image
+              src={brandLogo}
+              alt="Tallyance Global"
+              height={38}
+              style={{ width: 'auto', height: 38 }}
+            />
           </div>
 
           <p style={{ fontSize: '0.82rem', color: '#6b7280', lineHeight: 1.65, maxWidth: 300 }}>
@@ -108,34 +104,34 @@ const Footer = () => {
                 fontSize: '0.8rem', color: '#4b5563', textDecoration: 'none',
                 transition: 'color 0.15s',
               }}
-              onMouseEnter={e => e.currentTarget.style.color = '#1a5c4e'}
+              onMouseEnter={e => e.currentTarget.style.color = '#002a6e'}
               onMouseLeave={e => e.currentTarget.style.color = '#4b5563'}
             >
               <span style={{
                 width: 28, height: 28, borderRadius: 7,
-                background: '#f0f9f5', border: '1px solid rgba(26,92,78,0.15)',
+                background: '#eef3fb', border: '1px solid rgba(0,42,110,0.15)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 fontSize: 13,
               }}>📞</span>
               +91 86883 49726
             </a>
             <a
-              href="mailto:qqualitybilling@gmail.com"
+              href="mailto:info@tallyanceglobal.com"
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: 8,
                 fontSize: '0.8rem', color: '#4b5563', textDecoration: 'none',
                 transition: 'color 0.15s',
               }}
-              onMouseEnter={e => e.currentTarget.style.color = '#1a5c4e'}
+              onMouseEnter={e => e.currentTarget.style.color = '#002a6e'}
               onMouseLeave={e => e.currentTarget.style.color = '#4b5563'}
             >
               <span style={{
                 width: 28, height: 28, borderRadius: 7,
-                background: '#f0f9f5', border: '1px solid rgba(26,92,78,0.15)',
+                background: '#eef3fb', border: '1px solid rgba(0,42,110,0.15)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 fontSize: 13,
               }}>✉️</span>
-              qqualitybilling@gmail.com
+              info@tallyanceglobal.com
             </a>
           </div>
 
@@ -154,9 +150,9 @@ const Footer = () => {
                   transition: 'background 0.15s, color 0.15s, border-color 0.15s',
                 }}
                 onMouseEnter={e => {
-                  e.currentTarget.style.background = '#f0f9f5'
-                  e.currentTarget.style.color = '#1a5c4e'
-                  e.currentTarget.style.borderColor = 'rgba(26,92,78,0.2)'
+                  e.currentTarget.style.background = '#eef3fb'
+                  e.currentTarget.style.color = '#002a6e'
+                  e.currentTarget.style.borderColor = 'rgba(0,42,110,0.2)'
                 }}
                 onMouseLeave={e => {
                   e.currentTarget.style.background = '#f9fafb'
@@ -174,7 +170,7 @@ const Footer = () => {
         <div>
           <div style={{
             fontSize: '0.65rem', fontWeight: 700, letterSpacing: '0.1em',
-            textTransform: 'uppercase', color: '#1a5c4e', marginBottom: 16,
+            textTransform: 'uppercase', color: '#002a6e', marginBottom: 16,
           }}>
             Navigation
           </div>
@@ -188,7 +184,7 @@ const Footer = () => {
                   transition: 'color 0.15s',
                   display: 'inline-flex', alignItems: 'center', gap: 6,
                 }}
-                onMouseEnter={e => e.currentTarget.style.color = '#0d0f1a'}
+                onMouseEnter={e => e.currentTarget.style.color = '#0a1a3a'}
                 onMouseLeave={e => e.currentTarget.style.color = '#6b7280'}
               >
                 {l.label}
@@ -201,7 +197,7 @@ const Footer = () => {
         <div>
           <div style={{
             fontSize: '0.65rem', fontWeight: 700, letterSpacing: '0.1em',
-            textTransform: 'uppercase', color: '#1a5c4e', marginBottom: 16,
+            textTransform: 'uppercase', color: '#002a6e', marginBottom: 16,
           }}>
             Legal
           </div>
@@ -218,7 +214,7 @@ const Footer = () => {
                   fontSize: '0.83rem', color: '#6b7280', textDecoration: 'none',
                   transition: 'color 0.15s',
                 }}
-                onMouseEnter={e => e.currentTarget.style.color = '#0d0f1a'}
+                onMouseEnter={e => e.currentTarget.style.color = '#0a1a3a'}
                 onMouseLeave={e => e.currentTarget.style.color = '#6b7280'}
               >
                 {l.label}
@@ -244,7 +240,7 @@ const Footer = () => {
         }}
       >
         <span style={{ fontSize: '0.75rem', color: '#9ca3af' }}>
-          © {year} Quality Billing. All rights reserved.
+          © {year} Tallyance Global. All rights reserved.
         </span>
         <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
           <Link

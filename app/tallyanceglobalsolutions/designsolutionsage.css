@@ -1,5 +1,5 @@
 /* ============================================
-   QualityBilling Solutions Page — CSS
+   Tallyance Global Solutions Page — CSS
    Light, clean, compressed bento layout
    ============================================ */
 
@@ -10,15 +10,15 @@
 }
 
 :root {
-  --color-bg: #f8f8fc;
+  --color-bg: #f7f9fc;
   --color-surface: #ffffff;
-  --color-border: #e8e8f0;
-  --color-text-primary: #0f0f1a;
-  --color-text-secondary: #6b6b80;
-  --color-text-muted: #a0a0b2;
-  --color-accent: #4f46e5;
-  --color-accent-light: #ede9fe;
-  --color-accent-hover: #4338ca;
+  --color-border: #e6ebf3;
+  --color-text-primary: #0a1a3a;
+  --color-text-secondary: #5c6a85;
+  --color-text-muted: #98a3b8;
+  --color-accent: #fc6d00;
+  --color-accent-light: #fff1e5;
+  --color-accent-hover: #e06000;
 
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -28,7 +28,7 @@
   --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
 
   --shadow-card: 0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
-  --shadow-card-hover: 0 4px 20px rgba(79,70,229,0.12), 0 1px 3px rgba(0,0,0,0.08);
+  --shadow-card-hover: 0 4px 20px rgba(252,109,0,0.12), 0 1px 3px rgba(0,0,0,0.08);
 
   --transition: all 0.25s ease;
 }
@@ -128,7 +128,7 @@ body {
    ============================================ */
 
 .qbs-header {
-  background: linear-gradient(160deg, #ffffff 0%, #f4f3ff 50%, #eef2ff 100%);
+  background: linear-gradient(160deg, #ffffff 0%, #fff7f0 50%, #fff4ea 100%);
   border-bottom: 1px solid var(--color-border);
 }
 
@@ -149,7 +149,7 @@ body {
   text-transform: uppercase;
   padding: 0.3rem 0.9rem;
   border-radius: 99px;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #ffd8b5;
   margin-bottom: 1.25rem;
 }
 
@@ -201,12 +201,12 @@ body {
   cursor: pointer;
   text-decoration: none;
   transition: var(--transition);
-  box-shadow: 0 2px 8px rgba(79,70,229,0.25);
+  box-shadow: 0 2px 8px rgba(252,109,0,0.25);
 }
 
 .qbs-btn-primary:hover {
   background: var(--color-accent-hover);
-  box-shadow: 0 4px 16px rgba(79,70,229,0.35);
+  box-shadow: 0 4px 16px rgba(252,109,0,0.35);
   transform: translateY(-1px);
 }
 
@@ -329,7 +329,7 @@ body {
 
 /* Card base */
 .qbs-card {
-  background: var(--card-bg, #f5f5ff);
+  background: var(--card-bg, #fff7f0);
   border: 1px solid rgba(0,0,0,0.05);
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -341,7 +341,7 @@ body {
 .qbs-card:hover {
   box-shadow: var(--shadow-card-hover);
   transform: translateY(-2px);
-  border-color: rgba(79,70,229,0.15);
+  border-color: rgba(252,109,0,0.15);
 }
 
 .qbs-card-inner {
@@ -497,7 +497,7 @@ body {
 
 .qbs-metric-card:hover {
   border-color: var(--color-accent);
-  box-shadow: 0 4px 16px rgba(79,70,229,0.1);
+  box-shadow: 0 4px 16px rgba(252,109,0,0.1);
 }
 
 .qbs-metric-value {
@@ -520,7 +520,7 @@ body {
    ============================================ */
 
 .qbs-cta-section {
-  background: linear-gradient(135deg, #4f46e5 0%, #6d28d9 100%);
+  background: linear-gradient(135deg, #002a6e 0%, #001536 100%);
   padding: 4rem 1.5rem;
   text-align: center;
 }
@@ -574,7 +574,7 @@ body {
 }
 
 .qbs-cta-section .qbs-btn-primary:hover {
-  background: #f0f0ff;
+  background: #fff4ea;
 }
 
 .qbs-cta-section .qbs-btn-ghost {
@@ -636,7 +636,7 @@ body {
   pointer-events: none;
   transition: opacity 0.3s ease, transform 0.3s ease, background 0.2s ease;
   z-index: 999;
-  box-shadow: 0 4px 14px rgba(79,70,229,0.35);
+  box-shadow: 0 4px 14px rgba(252,109,0,0.35);
 }
 
 .qbs-scroll-top:hover {

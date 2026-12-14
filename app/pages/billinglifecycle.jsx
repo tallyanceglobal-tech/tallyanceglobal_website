@@ -18,7 +18,7 @@ const STEPS = [
         { label: 'Start Date', value: 'Jul 14, 2025' },
       ],
       highlight: { label: 'QUOTE TOTAL', value: '$240,625' },
-      badge: { text: 'Quote Sent', color: '#1a5c4e' },
+      badge: { text: 'Quote Sent', color: '#002a6e' },
     },
   },
   {
@@ -124,7 +124,7 @@ const POINTS = [
 
 const QuoteCard = () => (
   <div style={{ background: '#fff', border: '1px solid #e5e7eb', borderRadius: 10, padding: '14px 16px', width: '100%' }}>
-    <div style={{ fontSize: 11, fontWeight: 700, color: '#0d0f1a', marginBottom: 10, fontFamily: 'Inter,sans-serif' }}>Enterprise SaaS Renewal FY25</div>
+    <div style={{ fontSize: 11, fontWeight: 700, color: '#0a1a3a', marginBottom: 10, fontFamily: 'Inter,sans-serif' }}>Enterprise SaaS Renewal FY25</div>
     {[{ l: 'Valid Until', v: 'Aug 15, 2025' }, { l: 'Start Date', v: 'Jul 14, 2025' }].map(r => (
       <div key={r.l} style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 5 }}>
         <span style={{ fontSize: 10, color: '#9ca3af', fontFamily: 'Inter,sans-serif' }}>{r.l}</span>
@@ -134,11 +134,11 @@ const QuoteCard = () => (
     <div style={{ height: 1, background: '#f3f4f6', margin: '10px 0' }} />
     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
       <span style={{ fontSize: 9, color: '#9ca3af', fontFamily: 'Inter,sans-serif', textTransform: 'uppercase', letterSpacing: '0.06em' }}>Quote Total</span>
-      <span style={{ fontSize: 16, fontWeight: 800, color: '#0d0f1a', fontFamily: 'Inter,sans-serif', letterSpacing: '-0.03em' }}>$240,625</span>
+      <span style={{ fontSize: 16, fontWeight: 800, color: '#0a1a3a', fontFamily: 'Inter,sans-serif', letterSpacing: '-0.03em' }}>$240,625</span>
     </div>
-    <div style={{ marginTop: 10, display: 'inline-flex', alignItems: 'center', gap: 5, background: '#f0f9f5', border: '1px solid rgba(26,92,78,0.18)', borderRadius: 100, padding: '4px 10px' }}>
-      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#1a5c4e" strokeWidth="2.2"><polyline points="22 2 11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-      <span style={{ fontSize: 10, fontWeight: 600, color: '#1a5c4e', fontFamily: 'Inter,sans-serif' }}>Quote Sent</span>
+    <div style={{ marginTop: 10, display: 'inline-flex', alignItems: 'center', gap: 5, background: '#eef3fb', border: '1px solid rgba(0,42,110,0.18)', borderRadius: 100, padding: '4px 10px' }}>
+      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#002a6e" strokeWidth="2.2"><polyline points="22 2 11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      <span style={{ fontSize: 10, fontWeight: 600, color: '#002a6e', fontFamily: 'Inter,sans-serif' }}>Quote Sent</span>
     </div>
   </div>
 )
@@ -148,14 +148,14 @@ const InvoiceCard = () => (
     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 8 }}>
       <div>
         <div style={{ fontSize: 9, color: '#9ca3af', fontFamily: 'Inter,sans-serif', marginBottom: 3 }}>INV-2048</div>
-        <div style={{ fontSize: 18, fontWeight: 800, color: '#0d0f1a', fontFamily: 'Inter,sans-serif', letterSpacing: '-0.03em' }}>$240,625</div>
+        <div style={{ fontSize: 18, fontWeight: 800, color: '#0a1a3a', fontFamily: 'Inter,sans-serif', letterSpacing: '-0.03em' }}>$240,625</div>
       </div>
       <div style={{ background: '#fef2f2', border: '1px solid rgba(239,68,68,0.2)', borderRadius: 5, padding: '3px 8px' }}>
         <span style={{ fontSize: 9, fontWeight: 700, color: '#dc2626', fontFamily: 'Inter,sans-serif', letterSpacing: '0.05em' }}>DUE</span>
       </div>
     </div>
     <div style={{ fontSize: 10, color: '#9ca3af', fontFamily: 'Inter,sans-serif', marginBottom: 12 }}>Due Date: Aug 15, 2025</div>
-    <div style={{ background: '#1a5c4e', borderRadius: 6, padding: '8px', textAlign: 'center' }}>
+    <div style={{ background: '#002a6e', borderRadius: 6, padding: '8px', textAlign: 'center' }}>
       <span style={{ fontSize: 11, fontWeight: 700, color: '#fff', fontFamily: 'Inter,sans-serif' }}>Pay Now</span>
     </div>
   </div>
@@ -170,8 +170,8 @@ const UsageCard = () => (
     </div>
     {[
       { desc: 'API Calls (First 100K Free)', qty: '0.00', total: '$0.00', color: '#9ca3af' },
-      { desc: 'API Calls (100K–500K @ $0.002)', qty: '250,000', total: '$500.00', color: '#0d0f1a' },
-      { desc: 'API Calls (500K–1M @ $0.0015)', qty: '300,000', total: '$450.00', color: '#0d0f1a' },
+      { desc: 'API Calls (100K–500K @ $0.002)', qty: '250,000', total: '$500.00', color: '#0a1a3a' },
+      { desc: 'API Calls (500K–1M @ $0.0015)', qty: '300,000', total: '$450.00', color: '#0a1a3a' },
     ].map((r, i) => (
       <div key={i} style={{ display: 'grid', gridTemplateColumns: '1fr auto auto', gap: '0 8px', marginBottom: 5 }}>
         <span style={{ fontSize: 9, color: r.color, fontFamily: 'Inter,sans-serif', lineHeight: 1.4 }}>{r.desc}</span>
@@ -181,7 +181,7 @@ const UsageCard = () => (
     ))}
     <div style={{ marginTop: 8, height: 32, display: 'flex', alignItems: 'flex-end', gap: 2 }}>
       {[4,6,5,8,9,12,10,15,18].map((h, i) => (
-        <div key={i} style={{ flex: 1, height: `${h * 1.6}px`, background: i >= 7 ? '#1a5c4e' : '#d1fae5', borderRadius: '2px 2px 0 0' }} />
+        <div key={i} style={{ flex: 1, height: `${h * 1.6}px`, background: i >= 7 ? '#002a6e' : '#dce6f7', borderRadius: '2px 2px 0 0' }} />
       ))}
     </div>
   </div>
@@ -190,16 +190,16 @@ const UsageCard = () => (
 const CollectionsCard = () => (
   <div style={{ background: '#fff', border: '1px solid #e5e7eb', borderRadius: 10, padding: '14px 16px', width: '100%' }}>
     <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 10 }}>
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1a5c4e" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-      <span style={{ fontSize: 11, fontWeight: 600, color: '#0d0f1a', fontFamily: 'Inter,sans-serif' }}>Promise to Pay</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#002a6e" strokeWidth="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span style={{ fontSize: 11, fontWeight: 600, color: '#0a1a3a', fontFamily: 'Inter,sans-serif' }}>Promise to Pay</span>
     </div>
     <div style={{ fontSize: 10, color: '#9ca3af', fontFamily: 'Inter,sans-serif', marginBottom: 8 }}>March 15, 2025</div>
     <div style={{ height: 4, background: '#f3f4f6', borderRadius: 2, marginBottom: 12, overflow: 'hidden' }}>
-      <div style={{ width: '78%', height: '100%', background: '#1a5c4e', borderRadius: 2 }} />
+      <div style={{ width: '78%', height: '100%', background: '#002a6e', borderRadius: 2 }} />
     </div>
     <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
       <span style={{ fontSize: 9, color: '#9ca3af', fontFamily: 'Inter,sans-serif' }}>File Attached</span>
-      <span style={{ fontSize: 16, fontWeight: 800, color: '#0d0f1a', fontFamily: 'Inter,sans-serif', letterSpacing: '-0.03em' }}>$240,625</span>
+      <span style={{ fontSize: 16, fontWeight: 800, color: '#0a1a3a', fontFamily: 'Inter,sans-serif', letterSpacing: '-0.03em' }}>$240,625</span>
     </div>
   </div>
 )
@@ -213,7 +213,7 @@ const RevenueCard = () => {
       <div style={{ display: 'flex', alignItems: 'flex-end', gap: 4, height: 52 }}>
         {bars.map((h, i) => (
           <div key={i} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 3, height: '100%', justifyContent: 'flex-end' }}>
-            <div style={{ width: '100%', height: `${(h / max) * 48}px`, background: i === bars.length - 1 ? '#1a5c4e' : i >= bars.length - 3 ? '#6ee7d0' : '#d1fae5', borderRadius: '2px 2px 0 0' }} />
+            <div style={{ width: '100%', height: `${(h / max) * 48}px`, background: i === bars.length - 1 ? '#002a6e' : i >= bars.length - 3 ? '#ffb27a' : '#dce6f7', borderRadius: '2px 2px 0 0' }} />
           </div>
         ))}
       </div>
@@ -254,9 +254,9 @@ const BillingLifecycleSection = () => {
         .bls-reveal { opacity:0; transform:translateY(24px); transition:opacity 0.6s cubic-bezier(.22,1,.36,1),transform 0.6s cubic-bezier(.22,1,.36,1); }
         .bls-reveal.bls-in { opacity:1; transform:translateY(0); }
         .bls-step-btn { cursor:pointer; background:none; border:none; padding:0; font-family:Inter,sans-serif; }
-        .bls-step-btn:hover .bls-step-icon { background:rgba(26,92,78,0.12) !important; }
+        .bls-step-btn:hover .bls-step-icon { background:rgba(0,42,110,0.12) !important; }
         .bls-point-card { transition:box-shadow 0.18s, border-color 0.18s, transform 0.18s; }
-        .bls-point-card:hover { box-shadow:0 6px 24px rgba(26,92,78,0.08); border-color:rgba(26,92,78,0.2) !important; transform:translateY(-2px); }
+        .bls-point-card:hover { box-shadow:0 6px 24px rgba(0,42,110,0.08); border-color:rgba(0,42,110,0.2) !important; transform:translateY(-2px); }
         @media(max-width:768px){
           .bls-header-grid { grid-template-columns:1fr !important; }
           .bls-lifecycle-panel { padding:24px 16px !important; }
@@ -273,10 +273,10 @@ const BillingLifecycleSection = () => {
           style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '32px 60px', alignItems: 'start', marginBottom: 48 }}>
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 7, marginBottom: 14 }}>
-              <span style={{ width: 14, height: 2, background: '#1a5c4e', borderRadius: 2, display: 'inline-block' }} />
-              <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#1a5c4e' }}>Billing Lifecycle</span>
+              <span style={{ width: 14, height: 2, background: '#002a6e', borderRadius: 2, display: 'inline-block' }} />
+              <span style={{ fontSize: 11, fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#002a6e' }}>Billing Lifecycle</span>
             </div>
-            <h2 style={{ fontSize: 'clamp(1.7rem, 3.5vw, 2.6rem)', fontWeight: 800, letterSpacing: '-0.04em', lineHeight: 1.1, color: '#0d0f1a', margin: 0 }}>
+            <h2 style={{ fontSize: 'clamp(1.7rem, 3.5vw, 2.6rem)', fontWeight: 800, letterSpacing: '-0.04em', lineHeight: 1.1, color: '#0a1a3a', margin: 0 }}>
               Centralized omni-channel<br />billing &amp; order management
             </h2>
           </div>
@@ -288,24 +288,24 @@ const BillingLifecycleSection = () => {
         </div>
 
         <div className={`bls-reveal ${visible ? 'bls-in' : ''}`}
-          style={{ transitionDelay: '0.1s', background: '#0d2b24', borderRadius: 18, padding: '32px 28px', marginBottom: 40 }}>
+          style={{ transitionDelay: '0.1s', background: '#001a45', borderRadius: 18, padding: '32px 28px', marginBottom: 40 }}>
 
           <div className="bls-steps-row" style={{ display: 'flex', alignItems: 'flex-start', gap: 0, marginBottom: 28, position: 'relative' }}>
-            <div style={{ position: 'absolute', top: 21, left: '10%', right: '10%', height: 2, background: 'rgba(78,205,196,0.3)', zIndex: 0 }} />
+            <div style={{ position: 'absolute', top: 21, left: '10%', right: '10%', height: 2, background: 'rgba(252,109,0,0.3)', zIndex: 0 }} />
             {STEPS.map((step, i) => (
               <button key={step.id} className="bls-step-btn" onClick={() => setActiveStep(i)}
                 style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 8, position: 'relative', zIndex: 1 }}>
                 <div className="bls-step-icon" style={{
                   width: 44, height: 44, borderRadius: '50%',
-                  background: activeStep === i ? '#4ecdc4' : 'rgba(78,205,196,0.1)',
-                  border: `2px solid ${activeStep === i ? '#4ecdc4' : 'rgba(78,205,196,0.3)'}`,
+                  background: activeStep === i ? '#fc6d00' : 'rgba(252,109,0,0.1)',
+                  border: `2px solid ${activeStep === i ? '#fc6d00' : 'rgba(252,109,0,0.3)'}`,
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  color: activeStep === i ? '#0d2b24' : '#4ecdc4',
+                  color: activeStep === i ? '#001a45' : '#fc6d00',
                   transition: 'all 0.2s',
                 }}>
                   {step.icon}
                 </div>
-                <span className="bls-step-label" style={{ fontSize: 9, fontWeight: 700, letterSpacing: '0.1em', color: activeStep === i ? '#4ecdc4' : 'rgba(78,205,196,0.5)', transition: 'color 0.2s' }}>
+                <span className="bls-step-label" style={{ fontSize: 9, fontWeight: 700, letterSpacing: '0.1em', color: activeStep === i ? '#fc6d00' : 'rgba(252,109,0,0.5)', transition: 'color 0.2s' }}>
                   {step.label}
                 </span>
               </button>
@@ -328,10 +328,10 @@ const BillingLifecycleSection = () => {
               opacity: visible ? 1 : 0, transform: visible ? 'translateY(0)' : 'translateY(20px)',
               transition: `opacity 0.5s ${0.22 + i * 0.06}s cubic-bezier(.22,1,.36,1), transform 0.5s ${0.22 + i * 0.06}s cubic-bezier(.22,1,.36,1), box-shadow 0.18s, border-color 0.18s`,
             }}>
-              <div style={{ width: 32, height: 32, borderRadius: 8, background: '#f0f9f5', border: '1px solid rgba(26,92,78,0.12)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#1a5c4e', flexShrink: 0 }}>
+              <div style={{ width: 32, height: 32, borderRadius: 8, background: '#eef3fb', border: '1px solid rgba(0,42,110,0.12)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#002a6e', flexShrink: 0 }}>
                 {p.icon}
               </div>
-              <div style={{ fontSize: '0.82rem', fontWeight: 700, color: '#0d0f1a', letterSpacing: '-0.015em', lineHeight: 1.3 }}>{p.title}</div>
+              <div style={{ fontSize: '0.82rem', fontWeight: 700, color: '#0a1a3a', letterSpacing: '-0.015em', lineHeight: 1.3 }}>{p.title}</div>
               <div style={{ fontSize: '0.76rem', color: '#6b7280', lineHeight: 1.62 }}>{p.desc}</div>
             </div>
           ))}

@@ -4,40 +4,40 @@
 
 /* ─── CSS VARIABLES: DARK MODE (default) ─── */
 :root {
-  --bg:            #0f1117;
-  --bg2:           #141720;
-  --bg3:           #1a1d28;
+  --bg:            #00122e;
+  --bg2:           #031a3d;
+  --bg3:           #0a2147;
   --surface:       rgba(255,255,255,0.02);
   --surface2:      rgba(255,255,255,0.05);
-  --teal:          #4ecdc4;
-  --teal-dim:      rgba(78,205,196,0.09);
-  --teal-border:   rgba(78,205,196,0.22);
-  --teal-glow:     rgba(78,205,196,0.12);
+  --teal:          #fc6d00;
+  --teal-dim:      rgba(252,109,0,0.09);
+  --teal-border:   rgba(252,109,0,0.22);
+  --teal-glow:     rgba(252,109,0,0.12);
   --white:         #ffffff;
-  --muted:         #8b92a9;
-  --dim:           #4a5068;
+  --muted:         #93a1bf;
+  --dim:           #4d5f85;
   --border:        rgba(255,255,255,0.07);
   --border-md:     rgba(255,255,255,0.12);
   --font:          'Inter', sans-serif;
-  --nav-bg:        rgba(15,17,23,0.88);
+  --nav-bg:        rgba(0,18,46,0.88);
   --drop-bg:       #ffffff;
   --drop-border:   rgba(0,0,0,0.08);
   --drop-shadow:   0 20px 60px rgba(0,0,0,0.35);
-  --drop-title:    #4ecdc4;
+  --drop-title:    #fc6d00;
   --drop-divider:  #f0f0f0;
-  --drop-icon-bg:  rgba(78,205,196,0.12);
-  --drop-label:    #1a1d28;
-  --drop-hover:    rgba(78,205,196,0.09);
-  --mob-bg:        #0f1117;
-  --mob-link:      #8b92a9;
-  --stat-lbl:      #4a5068;
+  --drop-icon-bg:  rgba(252,109,0,0.12);
+  --drop-label:    #0a2147;
+  --drop-hover:    rgba(252,109,0,0.09);
+  --mob-bg:        #00122e;
+  --mob-link:      #93a1bf;
+  --stat-lbl:      #4d5f85;
   --chip-bg:       rgba(255,255,255,0.04);
   --chip-border:   rgba(255,255,255,0.08);
-  --chip-color:    #4a5068;
+  --chip-color:    #4d5f85;
   --ham-line:      #ffffff;
   --logo-color:    #ffffff;
   --h1-color:      #ffffff;
-  --sub-color:     #8b92a9;
+  --sub-color:     #93a1bf;
   --cta-ghost-txt: #ffffff;
   --cta-ghost-bg:  rgba(255,255,255,0.06);
   --cta-ghost-bdr: rgba(255,255,255,0.12);
@@ -46,17 +46,17 @@
   --btn-ghost-bdr: rgba(255,255,255,0.12);
   --stats-bg:      rgba(255,255,255,0.02);
   --stats-border:  rgba(255,255,255,0.07);
-  --float-label-bg: rgba(20,23,32,0.92);
-  --float-label-border: rgba(78,205,196,0.22);
-  --dash-overlay: linear-gradient(180deg, transparent 60%, rgba(15,17,23,0.55) 100%);
-  --grid-line:    rgba(78,205,196,0.04);
+  --float-label-bg: rgba(3,26,61,0.92);
+  --float-label-border: rgba(252,109,0,0.22);
+  --dash-overlay: linear-gradient(180deg, transparent 60%, rgba(0,18,46,0.55) 100%);
+  --grid-line:    rgba(252,109,0,0.04);
   --orb-opacity:  0.22;
-  --dot-color:    #4ecdc4;
-  --deco-border:  rgba(78,205,196,0.15);
-  --deco-bg:      rgba(78,205,196,0.03);
+  --dot-color:    #fc6d00;
+  --deco-border:  rgba(252,109,0,0.15);
+  --deco-bg:      rgba(252,109,0,0.03);
   --toggle-bg:    rgba(255,255,255,0.07);
   --toggle-border:rgba(255,255,255,0.15);
-  --toggle-icon:  #8b92a9;
+  --toggle-icon:  #93a1bf;
 }
 
 /* ─── CSS VARIABLES: LIGHT MODE ─── */
@@ -66,11 +66,11 @@
   --bg3:           #e8ecf2;
   --surface:       rgba(0,0,0,0.02);
   --surface2:      rgba(0,0,0,0.04);
-  --teal:          #0e9e97;
-  --teal-dim:      rgba(14,158,151,0.09);
-  --teal-border:   rgba(14,158,151,0.28);
-  --teal-glow:     rgba(14,158,151,0.1);
-  --white:         #0f1117;
+  --teal:          #e06000;
+  --teal-dim:      rgba(224,96,0,0.09);
+  --teal-border:   rgba(224,96,0,0.28);
+  --teal-glow:     rgba(224,96,0,0.1);
+  --white:         #00122e;
   --muted:         #5a6375;
   --dim:           #8a93a8;
   --border:        rgba(0,0,0,0.08);
@@ -79,37 +79,37 @@
   --drop-bg:       #ffffff;
   --drop-border:   rgba(0,0,0,0.1);
   --drop-shadow:   0 20px 60px rgba(0,0,0,0.14);
-  --drop-title:    #0e9e97;
+  --drop-title:    #e06000;
   --drop-divider:  #eef0f4;
-  --drop-icon-bg:  rgba(14,158,151,0.1);
-  --drop-label:    #1a1d28;
-  --drop-hover:    rgba(14,158,151,0.07);
+  --drop-icon-bg:  rgba(224,96,0,0.1);
+  --drop-label:    #0a2147;
+  --drop-hover:    rgba(224,96,0,0.07);
   --mob-bg:        #f5f7fa;
   --mob-link:      #5a6375;
   --stat-lbl:      #8a93a8;
   --chip-bg:       rgba(0,0,0,0.04);
   --chip-border:   rgba(0,0,0,0.09);
   --chip-color:    #8a93a8;
-  --ham-line:      #1a1d28;
-  --logo-color:    #1a1d28;
-  --h1-color:      #0f1117;
+  --ham-line:      #0a2147;
+  --logo-color:    #0a2147;
+  --h1-color:      #00122e;
   --sub-color:     #5a6375;
-  --cta-ghost-txt: #1a1d28;
+  --cta-ghost-txt: #0a2147;
   --cta-ghost-bg:  rgba(0,0,0,0.05);
   --cta-ghost-bdr: rgba(0,0,0,0.14);
-  --btn-ghost-txt: #1a1d28;
+  --btn-ghost-txt: #0a2147;
   --btn-ghost-bg:  rgba(0,0,0,0.05);
   --btn-ghost-bdr: rgba(0,0,0,0.12);
   --stats-bg:      rgba(0,0,0,0.02);
   --stats-border:  rgba(0,0,0,0.08);
   --float-label-bg: rgba(255,255,255,0.95);
-  --float-label-border: rgba(14,158,151,0.25);
+  --float-label-border: rgba(224,96,0,0.25);
   --dash-overlay: linear-gradient(180deg, transparent 60%, rgba(245,247,250,0.45) 100%);
-  --grid-line:    rgba(14,158,151,0.06);
+  --grid-line:    rgba(224,96,0,0.06);
   --orb-opacity:  0.14;
-  --dot-color:    #0e9e97;
-  --deco-border:  rgba(14,158,151,0.18);
-  --deco-bg:      rgba(14,158,151,0.04);
+  --dot-color:    #e06000;
+  --deco-border:  rgba(224,96,0,0.18);
+  --deco-bg:      rgba(224,96,0,0.04);
   --toggle-bg:    rgba(0,0,0,0.06);
   --toggle-border:rgba(0,0,0,0.15);
   --toggle-icon:  #5a6375;
@@ -150,8 +150,8 @@ html, body {
   animation: orbFloat 14s ease-in-out infinite;
 }
 .qb-orb-1 { width: 620px; height: 520px; background: var(--teal); top: -120px; right: -80px; animation-duration: 14s; }
-.qb-orb-2 { width: 400px; height: 400px; background: #2a9d94; bottom: 80px; left: -70px; animation-duration: 20s; animation-delay: -5s; }
-.qb-orb-3 { width: 280px; height: 280px; background: #7f5af0; top: 38%; right: 28%; opacity: 0.1; animation-duration: 24s; animation-delay: -10s; }
+.qb-orb-2 { width: 400px; height: 400px; background: #1f4f9c; bottom: 80px; left: -70px; animation-duration: 20s; animation-delay: -5s; }
+.qb-orb-3 { width: 280px; height: 280px; background: #2d62c4; top: 38%; right: 28%; opacity: 0.1; animation-duration: 24s; animation-delay: -10s; }
 
 @keyframes orbFloat {
   0%, 100% { transform: translate(0, 0) scale(1); }
@@ -207,7 +207,7 @@ html, body {
   width: 30px; height: 30px; border-radius: 7px;
   background: #ffffff;
   display: flex; align-items: center; justify-content: center;
-  font-weight: 900; font-size: 13px; color: #0f1117;
+  font-weight: 900; font-size: 13px; color: #00122e;
   letter-spacing: -0.5px; flex-shrink: 0;
 }
 .qb-logo-text { font-weight: 700; font-size: 1rem; color: var(--logo-color); letter-spacing: -0.02em; transition: color 0.3s; }
@@ -258,7 +258,7 @@ html, body {
 
 .qb-btn-main {
   padding: 9px 20px; font-size: 0.84rem; font-weight: 600;
-  color: #0f1117; background: var(--teal);
+  color: #ffffff; background: var(--teal);
   border: none; border-radius: 100px; cursor: pointer;
   text-decoration: none; font-family: var(--font);
   transition: opacity 0.15s, transform 0.12s, background 0.3s;
@@ -428,7 +428,7 @@ html, body {
 
 .qb-cta-main {
   padding: 12px 28px; font-size: 0.9rem; font-weight: 600;
-  color: #0f1117; background: var(--teal);
+  color: #ffffff; background: var(--teal);
   border: none; border-radius: 100px;
   cursor: pointer; font-family: var(--font);
   text-decoration: none;
@@ -507,7 +507,7 @@ html, body {
 
 @keyframes dashGlow {
   0%, 100% { box-shadow: 0 0 60px var(--teal-glow); }
-  50%       { box-shadow: 0 0 110px rgba(78,205,196,0.18); }
+  50%       { box-shadow: 0 0 110px rgba(252,109,0,0.18); }
 }
 
 .qb-dash-overlay {

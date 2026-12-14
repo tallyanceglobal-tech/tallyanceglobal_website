@@ -9,32 +9,32 @@
 /* ── Navbar-scoped tokens (dark appearance by default) ── */
 .qb-nav,
 .qb-mobile {
-  --nb-teal:          #4ecdc4;
-  --nb-teal-dim:      rgba(78,205,196,0.09);
-  --nb-teal-border:   rgba(78,205,196,0.22);
-  --nb-nav-bg:        rgba(15,17,23,0.88);
+  --nb-teal:          #fc6d00;
+  --nb-teal-dim:      rgba(252,109,0,0.09);
+  --nb-teal-border:   rgba(252,109,0,0.22);
+  --nb-nav-bg:        rgba(0,18,46,0.88);
   --nb-border:        rgba(255,255,255,0.07);
   --nb-surface2:      rgba(255,255,255,0.05);
-  --nb-muted:         #8b92a9;
+  --nb-muted:         #93a1bf;
   --nb-white:         #ffffff;
   --nb-logo-color:    #ffffff;
   --nb-drop-bg:       #ffffff;
   --nb-drop-border:   rgba(0,0,0,0.08);
   --nb-drop-shadow:   0 20px 60px rgba(0,0,0,0.35);
-  --nb-drop-title:    #4ecdc4;
+  --nb-drop-title:    #fc6d00;
   --nb-drop-divider:  #f0f0f0;
-  --nb-drop-icon-bg:  rgba(78,205,196,0.12);
-  --nb-drop-label:    #1a1d28;
-  --nb-drop-hover:    rgba(78,205,196,0.09);
-  --nb-mob-bg:        #0f1117;
-  --nb-mob-link:      #8b92a9;
+  --nb-drop-icon-bg:  rgba(252,109,0,0.12);
+  --nb-drop-label:    #0a2147;
+  --nb-drop-hover:    rgba(252,109,0,0.09);
+  --nb-mob-bg:        #00122e;
+  --nb-mob-link:      #93a1bf;
   --nb-ham-line:      #ffffff;
   --nb-btn-ghost-txt: #ffffff;
   --nb-btn-ghost-bg:  rgba(255,255,255,0.07);
   --nb-btn-ghost-bdr: rgba(255,255,255,0.12);
   --nb-toggle-bg:     rgba(255,255,255,0.07);
   --nb-toggle-border: rgba(255,255,255,0.15);
-  --nb-toggle-icon:   #8b92a9;
+  --nb-toggle-icon:   #93a1bf;
   --nb-font:          'Inter', sans-serif;
 }
 
@@ -59,9 +59,14 @@
   width: 30px; height: 30px; border-radius: 7px;
   background: #ffffff;
   display: flex; align-items: center; justify-content: center;
-  font-weight: 900; font-size: 13px; color: #0f1117;
+  font-weight: 900; font-size: 13px; color: #00122e;
   letter-spacing: -0.5px; flex-shrink: 0;
   overflow: hidden;
+}
+.qb-logo-img {
+  display: block;
+  height: 34px;
+  width: auto;
 }
 .qb-logo-text {
   font-weight: 700; font-size: 1rem;
@@ -122,7 +127,7 @@
 
 .qb-btn-main {
   padding: 9px 20px; font-size: 0.84rem; font-weight: 600;
-  color: #0f1117; background: var(--nb-teal);
+  color: #ffffff; background: var(--nb-teal);
   border: none; border-radius: 100px; cursor: pointer;
   text-decoration: none; font-family: var(--nb-font);
   transition: opacity 0.15s, transform 0.12s;
@@ -234,7 +239,7 @@
 .qb-mobile .qb-cta-main {
   display: block; text-align: center; padding: 13px; border-radius: 10px;
   font-size: 0.95rem; font-weight: 600; font-family: var(--nb-font);
-  color: #0f1117; background: var(--nb-teal);
+  color: #ffffff; background: var(--nb-teal);
   border: none; text-decoration: none;
   transition: opacity 0.15s;
 }
@@ -270,7 +275,7 @@
   align-items: center;
   justify-content: center;
 
-  color: #06b6d4;
-  background: rgba(6, 182, 212, 0.15);
-  border: 1px solid rgba(6, 182, 212, 0.3);
+  color: #fc6d00;
+  background: rgba(252,109,0, 0.15);
+  border: 1px solid rgba(252,109,0, 0.3);
 }

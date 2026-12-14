@@ -37,8 +37,8 @@ const MiniLineChart = () => (
       <svg className="mock-line-svg" viewBox="0 0 300 56" preserveAspectRatio="none">
         <defs>
           <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#5b6af0" stopOpacity="0.4" />
-            <stop offset="100%" stopColor="#5b6af0" stopOpacity="0" />
+            <stop offset="0%" stopColor="#fc6d00" stopOpacity="0.4" />
+            <stop offset="100%" stopColor="#fc6d00" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path className="mock-fill-path" d="M0,48 C30,42 55,38 80,30 C110,20 130,25 160,16 C190,8 220,14 250,6 C270,2 285,4 300,2 L300,56 L0,56 Z" />
@@ -95,7 +95,7 @@ const FeatureSection = () => {
         </div>
         <h2 className="fs-title">
           Explore the features of<br />
-          <em>Quality Billing</em>
+          <em>Tallyance Global</em>
         </h2>
         <p className="fs-subtitle">
           From subscription management to global tax compliance,
@@ -119,7 +119,7 @@ const FeatureSection = () => {
               <div className="mock-dash-bar-dots">
                 <div className="mock-dot r" /><div className="mock-dot y" /><div className="mock-dot g" />
               </div>
-              <span className="mock-dash-label">QB · LIVE</span>
+              <span className="mock-dash-label">TG · LIVE</span>
             </div>
             <div className="mock-dash-body">
               <div className="mock-metric-row">
@@ -233,7 +233,7 @@ const FeatureSection = () => {
           </div>
           <div className="mock-txn-list">
             {[
-              { initials: 'NK', color: '#5b6af0', bg: '#eef0fd', name: 'NucleoStack', sub: 'Annual Pro', amt: '+$1,200', neg: false },
+              { initials: 'NK', color: '#fc6d00', bg: '#fff4ea', name: 'NucleoStack', sub: 'Annual Pro', amt: '+$1,200', neg: false },
               { initials: 'KS', color: '#22c55e', bg: '#f0fdf4', name: 'Kira SaaS', sub: 'Monthly Team', amt: '+$349', neg: false },
               { initials: 'VX', color: '#f87171', bg: '#fff1f2', name: 'Vortex.io', sub: 'Payment failed', amt: '-$89', neg: true },
               { initials: 'GL', color: '#fb923c', bg: '#fff7ed', name: 'GridBase', sub: 'Starter Plan', amt: '+$49', neg: false },

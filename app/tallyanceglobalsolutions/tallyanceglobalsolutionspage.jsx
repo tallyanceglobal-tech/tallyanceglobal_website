@@ -1,6 +1,6 @@
 'use client'
 import { useEffect, useRef } from "react";
-import "../qualitybillingsolutions/designsolutionsage.css";
+import "../tallyanceglobalsolutions/designsolutionsage.css";
 import NewNavbar from '../pages/newnavbar'
 import Footer from '../pages/footersection'
 
@@ -13,7 +13,7 @@ const services = [
       "Manage the full lifecycle of customer subscriptions — from plan creation and upgrades to downgrades and cancellations — with complete audit trails and instant notifications.",
     tag: "Core",
     size: "large",
-    color: "#f0f4ff",
+    color: "#fff4ea",
   },
   {
     id: 2,
@@ -23,7 +23,7 @@ const services = [
       "Automate billing cycles with flexible intervals — daily, weekly, monthly, or custom. Handles prorations, mid-cycle changes, and retries without manual intervention.",
     tag: "Payments",
     size: "medium",
-    color: "#f5f0ff",
+    color: "#eef3fb",
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const services = [
       "Accept payments in 150+ currencies across 50+ countries. Localized payment methods, real-time FX conversion, and cross-border compliance built in.",
     tag: "Global",
     size: "medium",
-    color: "#f0fff4",
+    color: "#eef3fb",
   },
   {
     id: 4,
@@ -73,7 +73,7 @@ const services = [
       "Unified dashboard with real-time revenue metrics, cohort analysis, churn forecasting, and exportable reports for stakeholders.",
     tag: "Analytics",
     size: "large",
-    color: "#f4f0ff",
+    color: "#eef3fb",
   },
   {
     id: 8,
@@ -83,7 +83,7 @@ const services = [
       "Intelligent payment recovery that sequences retries, sends personalized reminder emails, and escalates gracefully — recovering up to 40% of failed payments.",
     tag: "Recovery",
     size: "medium",
-    color: "#f0fff8",
+    color: "#fff5ec",
   },
   {
     id: 9,
@@ -103,7 +103,7 @@ const services = [
       "Automatic VAT calculation, EU OSS compliance, and digital goods tax rules handled across 80+ jurisdictions. Audit-ready reports generated on demand.",
     tag: "Tax",
     size: "small",
-    color: "#f0f4ff",
+    color: "#fff4ea",
   },
   {
     id: 11,
@@ -113,7 +113,7 @@ const services = [
       "Let customers pause instead of cancel. Configure pause durations, proration rules, and automatic resume — reducing churn without losing the relationship.",
     tag: "Retention",
     size: "small",
-    color: "#fff0f8",
+    color: "#fff3e8",
   },
   {
     id: 12,
@@ -123,7 +123,7 @@ const services = [
       "Create percentage or fixed discounts, trial extensions, and referral rewards. Set usage limits, expiry dates, and eligibility rules with ease.",
     tag: "Growth",
     size: "medium",
-    color: "#f0fff4",
+    color: "#eef3fb",
   },
   {
     id: 13,
@@ -133,7 +133,7 @@ const services = [
       "Built for software businesses — plan tiers, seat-based billing, usage metering, and feature gating all configurable from one unified control panel.",
     tag: "SaaS",
     size: "large",
-    color: "#f5f0ff",
+    color: "#eef3fb",
   },
   {
     id: 14,
@@ -163,7 +163,7 @@ const services = [
       "Track Monthly and Annual Recurring Revenue with real-time dashboards. Segment by plan, region, or cohort to identify growth levers.",
     tag: "Metrics",
     size: "small",
-    color: "#f4f0ff",
+    color: "#eef3fb",
   },
   {
     id: 17,
@@ -173,7 +173,7 @@ const services = [
       "Build and manage your own affiliate program. Track referrals, automate commission payouts, and give partners a real-time dashboard.",
     tag: "Partnerships",
     size: "medium",
-    color: "#f0fff8",
+    color: "#fff5ec",
   },
   {
     id: 18,
@@ -203,7 +203,7 @@ const services = [
       "Sync your billing data directly into Snowflake for advanced analytics, data warehousing, and cross-platform business intelligence at scale.",
     tag: "Data",
     size: "small",
-    color: "#f0f4ff",
+    color: "#fff4ea",
   },
 ];
 
@@ -214,7 +214,7 @@ const stats = [
   { value: "50+", label: "Countries Covered" },
 ];
 
-export default function QualitybillingsolutionsPage() {
+export default function TallyanceGlobalSolutionsPage() {
   const topRef = useRef(null);
 
   useEffect(() => {
@@ -330,7 +330,7 @@ export default function QualitybillingsolutionsPage() {
           <div className="qbs-cta-badge">Get Started Today</div>
           <h2 className="qbs-cta-title">Ready to modernize your billing?</h2>
           <p className="qbs-cta-sub">
-            Join 5,000+ companies who trust QualityBilling to power their revenue.
+            Join 5,000+ companies who trust Tallyance Global to power their revenue.
           </p>
           <div className="qbs-cta-actions">
             <button className="qbs-btn-primary qbs-btn-lg">Start Free — No Card Needed</button>
@@ -355,35 +355,35 @@ function ServiceVisual({ id, icon }) {
   const visuals = {
     1: ( // Subscription Management - cycle arrows
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="10" y="20" width="30" height="20" rx="4" fill="#c7d2fe" />
-        <rect x="50" y="20" width="30" height="20" rx="4" fill="#a5b4fc" />
-        <rect x="80" y="20" width="30" height="20" rx="4" fill="#818cf8" opacity="0.6" />
-        <path d="M40 30 L50 30" stroke="#818cf8" strokeWidth="2" markerEnd="url(#arr)" />
-        <path d="M80 30 L90 30" stroke="#818cf8" strokeWidth="2" />
-        <path d="M100 45 Q100 55 60 55 Q20 55 20 45" stroke="#a5b4fc" strokeWidth="1.5" strokeDasharray="3 2" fill="none" />
-        <polygon points="20,42 17,47 23,47" fill="#a5b4fc" />
+        <rect x="10" y="20" width="30" height="20" rx="4" fill="#ffd8b5" />
+        <rect x="50" y="20" width="30" height="20" rx="4" fill="#ffc08a" />
+        <rect x="80" y="20" width="30" height="20" rx="4" fill="#ff9a4d" opacity="0.6" />
+        <path d="M40 30 L50 30" stroke="#ff9a4d" strokeWidth="2" markerEnd="url(#arr)" />
+        <path d="M80 30 L90 30" stroke="#ff9a4d" strokeWidth="2" />
+        <path d="M100 45 Q100 55 60 55 Q20 55 20 45" stroke="#ffc08a" strokeWidth="1.5" strokeDasharray="3 2" fill="none" />
+        <polygon points="20,42 17,47 23,47" fill="#ffc08a" />
       </svg>
     ),
     2: ( // Recurring Billing - calendar
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="20" y="10" width="80" height="45" rx="6" fill="#ede9fe" />
-        <rect x="20" y="10" width="80" height="16" rx="6" fill="#c4b5fd" />
-        <rect x="20" y="20" width="80" height="6" fill="#c4b5fd" />
+        <rect x="20" y="10" width="80" height="45" rx="6" fill="#fff1e5" />
+        <rect x="20" y="10" width="80" height="16" rx="6" fill="#a9bfe8" />
+        <rect x="20" y="20" width="80" height="6" fill="#a9bfe8" />
         {[0,1,2,3,4].map(i => (
-          <rect key={i} x={28 + i*16} y="35" width="10" height="10" rx="2" fill={i === 2 ? "#7c3aed" : "#ddd6fe"} />
+          <rect key={i} x={28 + i*16} y="35" width="10" height="10" rx="2" fill={i === 2 ? "#1f4f9c" : "#d4e0f4"} />
         ))}
         <text x="31" y="43" fontSize="6" fill={`#fff`}>15</text>
       </svg>
     ),
     3: ( // Global Payments - globe
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="60" cy="30" r="22" fill="#d1fae5" />
-        <ellipse cx="60" cy="30" rx="10" ry="22" fill="none" stroke="#6ee7b7" strokeWidth="1.5" />
-        <line x1="38" y1="30" x2="82" y2="30" stroke="#6ee7b7" strokeWidth="1.5" />
-        <line x1="40" y1="20" x2="80" y2="20" stroke="#6ee7b7" strokeWidth="1" />
-        <line x1="40" y1="40" x2="80" y2="40" stroke="#6ee7b7" strokeWidth="1" />
-        <circle cx="60" cy="30" r="22" fill="none" stroke="#34d399" strokeWidth="1.5" />
-        <circle cx="85" cy="15" r="7" fill="#059669" />
+        <circle cx="60" cy="30" r="22" fill="#dce6f7" />
+        <ellipse cx="60" cy="30" rx="10" ry="22" fill="none" stroke="#8fb0e6" strokeWidth="1.5" />
+        <line x1="38" y1="30" x2="82" y2="30" stroke="#8fb0e6" strokeWidth="1.5" />
+        <line x1="40" y1="20" x2="80" y2="20" stroke="#8fb0e6" strokeWidth="1" />
+        <line x1="40" y1="40" x2="80" y2="40" stroke="#8fb0e6" strokeWidth="1" />
+        <circle cx="60" cy="30" r="22" fill="none" stroke="#4a78c8" strokeWidth="1.5" />
+        <circle cx="85" cy="15" r="7" fill="#1f4f9c" />
         <text x="82" y="18" fontSize="7" fill="#fff">$</text>
       </svg>
     ),
@@ -402,9 +402,9 @@ function ServiceVisual({ id, icon }) {
         <rect x="25" y="20" width="70" height="25" rx="4" fill="#fee2e2" />
         <rect x="25" y="20" width="15" height="25" rx="4" fill="#fca5a5" />
         <rect x="40" y="20" width="20" height="25" fill="#f87171" opacity="0.4" />
-        <rect x="60" y="20" width="35" height="25" rx="4" fill="#d1fae5" />
+        <rect x="60" y="20" width="35" height="25" rx="4" fill="#dce6f7" />
         <text x="28" y="36" fontSize="8" fill="#ef4444">✗</text>
-        <text x="91" y="36" fontSize="8" fill="#10b981">✓</text>
+        <text x="91" y="36" fontSize="8" fill="#1f4f9c">✓</text>
         <circle cx="60" cy="13" r="5" fill="#ef4444" />
         <text x="57.5" y="16" fontSize="7" fill="#fff">!</text>
       </svg>
@@ -424,18 +424,18 @@ function ServiceVisual({ id, icon }) {
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
         {[12,22,16,30,24,38,28].map((h, i) => (
           <rect key={i} x={16 + i*14} y={50-h} width="10" height={h} rx="3"
-            fill={i === 5 ? "#7c3aed" : "#ddd6fe"} />
+            fill={i === 5 ? "#1f4f9c" : "#d4e0f4"} />
         ))}
-        <line x1="14" y1="50" x2="110" y2="50" stroke="#a78bfa" strokeWidth="1" />
-        <path d="M16 38 Q30 30 44 34 Q58 38 72 20 Q86 12 100 18" stroke="#7c3aed" strokeWidth="1.5" fill="none" strokeDasharray="3 2" />
+        <line x1="14" y1="50" x2="110" y2="50" stroke="#6f93d8" strokeWidth="1" />
+        <path d="M16 38 Q30 30 44 34 Q58 38 72 20 Q86 12 100 18" stroke="#1f4f9c" strokeWidth="1.5" fill="none" strokeDasharray="3 2" />
       </svg>
     ),
     8: ( // Smart Dunning
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
         {[0,1,2].map(i => (
           <g key={i}>
-            <rect x={20 + i*32} y={15 + i*5} width="28" height="18" rx="4" fill={["#d1fae5","#fef3c7","#fee2e2"][i]} />
-            <text x={26 + i*32} y={27 + i*5} fontSize="7" fill={["#059669","#d97706","#dc2626"][i]}>
+            <rect x={20 + i*32} y={15 + i*5} width="28" height="18" rx="4" fill={["#dce6f7","#fef3c7","#fee2e2"][i]} />
+            <text x={26 + i*32} y={27 + i*5} fontSize="7" fill={["#1f4f9c","#d97706","#dc2626"][i]}>
               {["Sent","Retry","Warn"][i]}
             </text>
           </g>
@@ -468,20 +468,20 @@ function ServiceVisual({ id, icon }) {
     ),
     11: ( // Subscription Pausing
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="60" cy="30" r="22" fill="#fce7f3" />
-        <rect x="50" y="18" width="8" height="24" rx="3" fill="#f9a8d4" />
-        <rect x="62" y="18" width="8" height="24" rx="3" fill="#f9a8d4" />
-        <circle cx="60" cy="30" r="22" stroke="#f472b6" strokeWidth="1.5" fill="none" />
+        <circle cx="60" cy="30" r="22" fill="#fff3e8" />
+        <rect x="50" y="18" width="8" height="24" rx="3" fill="#ffc28f" />
+        <rect x="62" y="18" width="8" height="24" rx="3" fill="#ffc28f" />
+        <circle cx="60" cy="30" r="22" stroke="#ff8a33" strokeWidth="1.5" fill="none" />
       </svg>
     ),
     12: ( // Coupon & Promos
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M15 20 L85 20 L85 45 L15 45 Z" fill="#d1fae5" stroke="#6ee7b7" strokeWidth="1" />
-        <circle cx="85" cy="32" r="7" fill="#ecfdf5" stroke="#6ee7b7" strokeWidth="1" />
-        <line x1="15" y1="32" x2="78" y2="32" stroke="#6ee7b7" strokeDasharray="4 2" strokeWidth="1" />
-        <text x="25" y="30" fontSize="8" fill="#059669" fontWeight="bold">20% OFF</text>
-        <text x="25" y="42" fontSize="6" fill="#6ee7b7">USE: SAVE20</text>
-        <rect x="88" y="18" width="20" height="10" rx="3" fill="#059669" />
+        <path d="M15 20 L85 20 L85 45 L15 45 Z" fill="#dce6f7" stroke="#8fb0e6" strokeWidth="1" />
+        <circle cx="85" cy="32" r="7" fill="#eef3fb" stroke="#8fb0e6" strokeWidth="1" />
+        <line x1="15" y1="32" x2="78" y2="32" stroke="#8fb0e6" strokeDasharray="4 2" strokeWidth="1" />
+        <text x="25" y="30" fontSize="8" fill="#1f4f9c" fontWeight="bold">20% OFF</text>
+        <text x="25" y="42" fontSize="6" fill="#8fb0e6">USE: SAVE20</text>
+        <rect x="88" y="18" width="20" height="10" rx="3" fill="#1f4f9c" />
         <text x="91" y="26" fontSize="6" fill="#fff">Apply</text>
       </svg>
     ),
@@ -490,11 +490,11 @@ function ServiceVisual({ id, icon }) {
         {[["Starter","$29",3],["Pro","$79",6],["Enterprise","$299",10]].map(([plan,price,h],i) => (
           <g key={i}>
             <rect x={12 + i*36} y={50-h*3} width="30" height={h*3} rx="3"
-              fill={["#ede9fe","#c4b5fd","#7c3aed"][i]} opacity={0.8} />
-            <text x={14 + i*36} y={46} fontSize="5" fill={i===2?"#fff":"#5b21b6"}>{plan}</text>
+              fill={["#fff1e5","#a9bfe8","#1f4f9c"][i]} opacity={0.8} />
+            <text x={14 + i*36} y={46} fontSize="5" fill={i===2?"#fff":"#002a6e"}>{plan}</text>
           </g>
         ))}
-        <line x1="10" y1="50" x2="110" y2="50" stroke="#a78bfa" strokeWidth="1" />
+        <line x1="10" y1="50" x2="110" y2="50" stroke="#6f93d8" strokeWidth="1" />
       </svg>
     ),
     14: ( // Tax Compliance
@@ -505,7 +505,7 @@ function ServiceVisual({ id, icon }) {
         {["Sales Tax","VAT","GST"].map((t,i) => (
           <g key={i}>
             <text x="38" y={39 + i*6} fontSize="6" fill="#78716c">{t}</text>
-            <text x="72" y={39 + i*6} fontSize="6" fill="#059669">✓</text>
+            <text x="72" y={39 + i*6} fontSize="6" fill="#1f4f9c">✓</text>
           </g>
         ))}
       </svg>
@@ -522,24 +522,24 @@ function ServiceVisual({ id, icon }) {
     ),
     16: ( // MRR & ARR Tracking
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M15 50 Q35 40 55 30 Q75 20 105 10" stroke="#818cf8" strokeWidth="2.5" fill="none" />
-        <path d="M15 50 Q35 40 55 30 Q75 20 105 10 L105 55 L15 55 Z" fill="#c7d2fe" opacity="0.3" />
+        <path d="M15 50 Q35 40 55 30 Q75 20 105 10" stroke="#ff9a4d" strokeWidth="2.5" fill="none" />
+        <path d="M15 50 Q35 40 55 30 Q75 20 105 10 L105 55 L15 55 Z" fill="#ffd8b5" opacity="0.3" />
         {[15,40,65,90].map((x,i) => (
-          <circle key={i} cx={x} cy={50-i*10} r="3.5" fill="#4f46e5" />
+          <circle key={i} cx={x} cy={50-i*10} r="3.5" fill="#fc6d00" />
         ))}
-        <text x="70" y="15" fontSize="7" fill="#4f46e5" fontWeight="bold">ARR ↑32%</text>
+        <text x="70" y="15" fontSize="7" fill="#fc6d00" fontWeight="bold">ARR ↑32%</text>
       </svg>
     ),
     17: ( // Affiliate Network
       <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="60" cy="30" r="8" fill="#d1fae5" stroke="#6ee7b7" strokeWidth="1.5" />
+        <circle cx="60" cy="30" r="8" fill="#dce6f7" stroke="#8fb0e6" strokeWidth="1.5" />
         {[[20,15],[100,15],[20,48],[100,48]].map(([x,y],i) => (
           <g key={i}>
-            <circle cx={x} cy={y} r="6" fill="#ecfdf5" stroke="#6ee7b7" strokeWidth="1" />
-            <line x1={x > 60 ? x-6 : x+6} y1={y} x2={y < 30 ? 55 : 55} y2={30} stroke="#a7f3d0" strokeWidth="1" />
+            <circle cx={x} cy={y} r="6" fill="#eef3fb" stroke="#8fb0e6" strokeWidth="1" />
+            <line x1={x > 60 ? x-6 : x+6} y1={y} x2={y < 30 ? 55 : 55} y2={30} stroke="#b9cdee" strokeWidth="1" />
           </g>
         ))}
-        <text x="56" y="33" fontSize="7" fill="#059669">HQ</text>
+        <text x="56" y="33" fontSize="7" fill="#1f4f9c">HQ</text>
       </svg>
     ),
     18: ( // Enterprise Scale

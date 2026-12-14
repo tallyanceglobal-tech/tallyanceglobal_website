@@ -26,12 +26,12 @@
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #5b6af0;
+  color: #fc6d00;
   margin-bottom: 14px;
 }
 .fs-eyebrow-line {
   width: 18px; height: 2px;
-  background: #5b6af0;
+  background: #fc6d00;
   border-radius: 2px;
 }
 
@@ -40,12 +40,12 @@
   font-weight: 800;
   letter-spacing: -0.04em;
   line-height: 1.1;
-  color: #0d0f1a;
+  color: #0a1a3a;
   margin-bottom: 14px;
 }
 .fs-title em {
   font-style: normal;
-  color: #5b6af0;
+  color: #fc6d00;
 }
 
 .fs-subtitle {
@@ -91,8 +91,8 @@
     border-color 0.25s ease;
 }
 .fs-card:hover {
-  box-shadow: 0 12px 40px rgba(91,106,240,0.1);
-  border-color: rgba(91,106,240,0.2);
+  box-shadow: 0 12px 40px rgba(252,109,0,0.1);
+  border-color: rgba(252,109,0,0.2);
   transform: translateY(-3px);
 }
 .fs-card.in-view:hover {
@@ -111,8 +111,8 @@
 .fs-card-icon {
   width: 40px; height: 40px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #eef0fd, #e4e7fc);
-  border: 1px solid rgba(91,106,240,0.15);
+  background: linear-gradient(135deg, #fff4ea, #ffe6d1);
+  border: 1px solid rgba(252,109,0,0.15);
   display: flex; align-items: center; justify-content: center;
   font-size: 18px;
   margin-bottom: 4px;
@@ -124,13 +124,13 @@
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: #5b6af0;
+  color: #fc6d00;
 }
 
 .fs-card-title {
   font-size: 1.08rem;
   font-weight: 700;
-  color: #0d0f1a;
+  color: #0a1a3a;
   letter-spacing: -0.025em;
   line-height: 1.25;
 }
@@ -197,17 +197,17 @@
   border: 1px solid rgba(0,0,0,0.05);
 }
 .mock-metric-label { font-size: 0.55rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #aab0c4; margin-bottom: 3px; }
-.mock-metric-val { font-size: 0.95rem; font-weight: 800; color: #0d0f1a; letter-spacing: -0.03em; }
-.mock-metric-val.accent { color: #5b6af0; }
+.mock-metric-val { font-size: 0.95rem; font-weight: 800; color: #0a1a3a; letter-spacing: -0.03em; }
+.mock-metric-val.accent { color: #fc6d00; }
 .mock-metric-val.green { color: #22c55e; }
 .mock-mini-bars {
   display: flex; align-items: flex-end; gap: 3px; height: 34px;
 }
 .mock-bar {
   flex: 1; border-radius: 3px 3px 0 0;
-  background: rgba(91,106,240,0.15);
+  background: rgba(252,109,0,0.15);
 }
-.mock-bar.hi { background: #5b6af0; }
+.mock-bar.hi { background: #fc6d00; }
 
 /* Card B — Analytics chart mock */
 .mock-chart {
@@ -218,7 +218,7 @@
   border: 1px solid rgba(0,0,0,0.06);
 }
 .mock-chart-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
-.mock-chart-title { font-size: 0.65rem; font-weight: 700; color: #0d0f1a; letter-spacing: -0.01em; }
+.mock-chart-title { font-size: 0.65rem; font-weight: 700; color: #0a1a3a; letter-spacing: -0.01em; }
 .mock-chart-badge {
   font-size: 0.58rem; font-weight: 600; color: #22c55e;
   background: rgba(34,197,94,0.1); border-radius: 100px; padding: 2px 7px;
@@ -226,7 +226,7 @@
 .mock-line-area { position: relative; height: 56px; }
 .mock-line-svg { width: 100%; height: 100%; }
 .mock-line-path {
-  fill: none; stroke: #5b6af0; stroke-width: 2;
+  fill: none; stroke: #fc6d00; stroke-width: 2;
   stroke-linecap: round; stroke-linejoin: round;
 }
 .mock-fill-path {
@@ -244,9 +244,9 @@
   display: flex; align-items: center; gap: 6px;
   padding: 6px 12px; background: #f6f7fb;
   border-radius: 100px; border: 1px solid rgba(0,0,0,0.07);
-  font-size: 0.68rem; font-weight: 600; color: #4a5068;
+  font-size: 0.68rem; font-weight: 600; color: #4d5f85;
 }
-.mock-flow-step.active { background: #5b6af0; color: #fff; border-color: #5b6af0; }
+.mock-flow-step.active { background: #fc6d00; color: #fff; border-color: #fc6d00; }
 .mock-flow-step.done { background: rgba(34,197,94,0.08); color: #22c55e; border-color: rgba(34,197,94,0.2); }
 .mock-flow-arrow { font-size: 0.7rem; color: #c0c6d8; }
 
@@ -263,7 +263,7 @@
   display: flex; align-items: center; justify-content: center;
   font-size: 9px; font-weight: 700;
 }
-.mock-txn-name { font-size: 0.68rem; font-weight: 600; color: #0d0f1a; }
+.mock-txn-name { font-size: 0.68rem; font-weight: 600; color: #0a1a3a; }
 .mock-txn-sub { font-size: 0.58rem; color: #aab0c4; }
 .mock-txn-amt { font-size: 0.72rem; font-weight: 700; color: #22c55e; }
 .mock-txn-amt.neg { color: #f87171; }
@@ -275,7 +275,7 @@
   font-size: 0.65rem; font-weight: 600;
 }
 .mock-status-pill.green { background: rgba(34,197,94,0.1); color: #22c55e; }
-.mock-status-pill.blue  { background: rgba(91,106,240,0.1); color: #5b6af0; }
+.mock-status-pill.blue  { background: rgba(252,109,0,0.1); color: #fc6d00; }
 .mock-status-pill.orange { background: rgba(251,146,60,0.1); color: #fb923c; }
 .mock-pulse-dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; animation: pulse 2s infinite; }
 @keyframes pulse { 0%,100%{opacity:1;} 50%{opacity:0.3;} }
@@ -283,11 +283,11 @@
 /* Big number accent */
 .mock-big-num {
   font-size: 2.6rem; font-weight: 900;
-  letter-spacing: -0.05em; color: #0d0f1a;
+  letter-spacing: -0.05em; color: #0a1a3a;
   line-height: 1;
   margin: 4px 0 2px;
 }
-.mock-big-num em { color: #5b6af0; font-style: normal; }
+.mock-big-num em { color: #fc6d00; font-style: normal; }
 .mock-big-sub { font-size: 0.68rem; color: #aab0c4; font-weight: 500; }
 
 /* Tag cloud for services */
@@ -295,8 +295,8 @@
 .mock-tag {
   padding: 3px 9px; border-radius: 6px;
   font-size: 0.62rem; font-weight: 500;
-  background: #f0f1fd; color: #5b6af0;
-  border: 1px solid rgba(91,106,240,0.15);
+  background: #fff4ea; color: #fc6d00;
+  border: 1px solid rgba(252,109,0,0.15);
 }
 
 /* ── RESPONSIVE ── */

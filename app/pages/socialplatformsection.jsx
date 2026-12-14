@@ -42,7 +42,7 @@ const CounterItem = ({ value, suffix, label, visible, delay }) => {
       transform: visible ? 'translateY(0)' : 'translateY(20px)',
       transition: `opacity 0.6s ${delay}s cubic-bezier(.22,1,.36,1), transform 0.6s ${delay}s cubic-bezier(.22,1,.36,1)`,
     }}>
-      <div style={{ fontSize: 'clamp(2.4rem, 5vw, 3.6rem)', fontWeight: 900, letterSpacing: '-0.05em', color: '#0d0f1a', lineHeight: 1, fontFamily: 'Inter,sans-serif' }}>
+      <div style={{ fontSize: 'clamp(2.4rem, 5vw, 3.6rem)', fontWeight: 900, letterSpacing: '-0.05em', color: '#0a1a3a', lineHeight: 1, fontFamily: 'Inter,sans-serif' }}>
         {v}{suffix}
       </div>
       <div style={{ fontSize: '0.78rem', color: '#9ca3af', marginTop: 6, fontWeight: 500, fontFamily: 'Inter,sans-serif' }}>{label}</div>
@@ -81,7 +81,7 @@ const SocialProofSection = () => {
         @keyframes spScroll { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
         .sp-ticker-wrap:hover .sp-ticker { animation-play-state:paused; }
         .sp-line-h { transition:width 1.2s cubic-bezier(.22,1,.36,1); }
-        .sp-step:hover .sp-step-num { background:#0d2b24 !important; color:#fff !important; }
+        .sp-step:hover .sp-step-num { background:#001a45 !important; color:#fff !important; }
         @media(max-width:768px){
           .sp-numbers-grid { grid-template-columns:1fr 1fr !important; gap:32px !important; }
           .sp-compare-grid { grid-template-columns:1fr !important; }
@@ -104,11 +104,11 @@ const SocialProofSection = () => {
             textAlign: 'center', marginBottom: 60,
           }}>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, marginBottom: 14 }}>
-              <span style={{ width: 14, height: 2, background: '#1a5c4e', borderRadius: 2, display: 'inline-block' }} />
-              <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#1a5c4e' }}>By the numbers</span>
-              <span style={{ width: 14, height: 2, background: '#1a5c4e', borderRadius: 2, display: 'inline-block' }} />
+              <span style={{ width: 14, height: 2, background: '#002a6e', borderRadius: 2, display: 'inline-block' }} />
+              <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#002a6e' }}>By the numbers</span>
+              <span style={{ width: 14, height: 2, background: '#002a6e', borderRadius: 2, display: 'inline-block' }} />
             </div>
-            <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 800, letterSpacing: '-0.04em', color: '#0d0f1a', lineHeight: 1.1, margin: 0 }}>
+            <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 800, letterSpacing: '-0.04em', color: '#0a1a3a', lineHeight: 1.1, margin: 0 }}>
               Infrastructure built to perform<br />at any scale.
             </h2>
           </div>
@@ -131,15 +131,15 @@ const SocialProofSection = () => {
             marginBottom: 56,
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 7, marginBottom: 14 }}>
-              <span style={{ width: 14, height: 2, background: '#1a5c4e', borderRadius: 2 }} />
-              <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#1a5c4e' }}>Why us</span>
+              <span style={{ width: 14, height: 2, background: '#002a6e', borderRadius: 2 }} />
+              <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#002a6e' }}>Why us</span>
             </div>
             <div className="sp-compare-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 80px', alignItems: 'start' }}>
-              <h2 style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.6rem)', fontWeight: 800, letterSpacing: '-0.04em', color: '#0d0f1a', lineHeight: 1.1, margin: 0 }}>
+              <h2 style={{ fontSize: 'clamp(1.8rem, 3.5vw, 2.6rem)', fontWeight: 800, letterSpacing: '-0.04em', color: '#0a1a3a', lineHeight: 1.1, margin: 0 }}>
                 Everything you need.<br />Nothing you don't.
               </h2>
               <p style={{ fontSize: '0.9rem', color: '#6b7280', lineHeight: 1.72, margin: 0, paddingTop: 6 }}>
-                Most billing tools either give you a basic payment processor or a bloated enterprise suite you'll spend months configuring. Quality Billing is purpose-built for the middle: complete billing infrastructure, ready in hours, not quarters.
+                Most billing tools either give you a basic payment processor or a bloated enterprise suite you'll spend months configuring. Tallyance Global is purpose-built for the middle: complete billing infrastructure, ready in hours, not quarters.
               </p>
             </div>
           </div>
@@ -172,11 +172,11 @@ const SocialProofSection = () => {
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16 }}>
                 <span style={{ fontSize: '0.72rem', fontWeight: 700, letterSpacing: '0.06em', textTransform: 'uppercase', color: '#9ca3af' }}>{row.label}</span>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                  <span style={{ fontSize: '0.7rem', color: '#9ca3af' }}>QB advantage</span>
+                  <span style={{ fontSize: '0.7rem', color: '#9ca3af' }}>Tallyance advantage</span>
                   <div style={{ width: 120, height: 4, background: '#e5e7eb', borderRadius: 2, overflow: 'hidden' }}>
-                    <div className="sp-line-h" style={{ height: '100%', background: '#1a5c4e', borderRadius: 2, width: v2 ? `${row.pct}%` : '0%', transitionDelay: `${0.3 + i * 0.15}s` }} />
+                    <div className="sp-line-h" style={{ height: '100%', background: '#002a6e', borderRadius: 2, width: v2 ? `${row.pct}%` : '0%', transitionDelay: `${0.3 + i * 0.15}s` }} />
                   </div>
-                  <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#1a5c4e', minWidth: 32 }}>{row.pct}%</span>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 700, color: '#002a6e', minWidth: 32 }}>{row.pct}%</span>
                 </div>
               </div>
               <div className="sp-compare-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 32px' }}>
@@ -190,7 +190,7 @@ const SocialProofSection = () => {
                   <div style={{ width: 18, height: 18, borderRadius: '50%', background: '#f0fdf4', border: '1px solid rgba(22,163,74,0.2)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, marginTop: 2 }}>
                     <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="#16a34a" strokeWidth="3"><polyline points="20 6 9 17 4 12"/></svg>
                   </div>
-                  <p style={{ fontSize: '0.83rem', color: '#0d0f1a', lineHeight: 1.65, margin: 0, fontWeight: 500 }}>{row.us}</p>
+                  <p style={{ fontSize: '0.83rem', color: '#0a1a3a', lineHeight: 1.65, margin: 0, fontWeight: 500 }}>{row.us}</p>
                 </div>
               </div>
             </div>
@@ -206,11 +206,11 @@ const SocialProofSection = () => {
             transition: 'opacity 0.55s, transform 0.55s cubic-bezier(.22,1,.36,1)',
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 7, marginBottom: 14 }}>
-              <span style={{ width: 14, height: 2, background: '#1a5c4e', borderRadius: 2 }} />
-              <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#1a5c4e' }}>Integrations</span>
+              <span style={{ width: 14, height: 2, background: '#002a6e', borderRadius: 2 }} />
+              <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: '#002a6e' }}>Integrations</span>
             </div>
             <div className="sp-compare-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '0 80px', alignItems: 'end' }}>
-              <h2 style={{ fontSize: 'clamp(1.7rem, 3vw, 2.4rem)', fontWeight: 800, letterSpacing: '-0.04em', color: '#0d0f1a', lineHeight: 1.1, margin: 0 }}>
+              <h2 style={{ fontSize: 'clamp(1.7rem, 3vw, 2.4rem)', fontWeight: 800, letterSpacing: '-0.04em', color: '#0a1a3a', lineHeight: 1.1, margin: 0 }}>
                 Plugs into the stack<br />you already use.
               </h2>
               <p style={{ fontSize: '0.87rem', color: '#6b7280', lineHeight: 1.7, margin: 0 }}>
@@ -251,11 +251,11 @@ const SocialProofSection = () => {
                   width: 38, height: 38, borderRadius: '50%',
                   border: '1px solid #e5e7eb', background: '#fff',
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
-                  fontSize: '0.72rem', fontWeight: 700, color: '#1a5c4e',
+                  fontSize: '0.72rem', fontWeight: 700, color: '#002a6e',
                   marginBottom: 18, transition: 'background 0.18s, color 0.18s',
                   letterSpacing: '0.02em',
                 }}>{s.num}</div>
-                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#0d0f1a', letterSpacing: '-0.02em', marginBottom: 8 }}>{s.title}</div>
+                <div style={{ fontSize: '0.95rem', fontWeight: 700, color: '#0a1a3a', letterSpacing: '-0.02em', marginBottom: 8 }}>{s.title}</div>
                 <div style={{ fontSize: '0.8rem', color: '#6b7280', lineHeight: 1.6 }}>{s.desc}</div>
               </div>
             ))}
@@ -267,7 +267,7 @@ const SocialProofSection = () => {
       <section ref={ref4} style={{ padding: '88px 24px', background: '#fff' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div className="sp-cta-inner" style={{
-            background: '#0d2b24',
+            background: '#001a45',
             borderRadius: 22,
             padding: '72px 80px',
             display: 'grid',
@@ -280,8 +280,8 @@ const SocialProofSection = () => {
           }}>
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 18 }}>
-                <span style={{ width: 5, height: 5, borderRadius: '50%', background: '#4ecdc4', display: 'inline-block', animation: 'sp-p 2s infinite' }} />
-                <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(78,205,196,0.7)' }}>Ready when you are</span>
+                <span style={{ width: 5, height: 5, borderRadius: '50%', background: '#fc6d00', display: 'inline-block', animation: 'sp-p 2s infinite' }} />
+                <span style={{ fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(252,109,0,0.7)' }}>Ready when you are</span>
               </div>
               <h2 className="sp-cta-title" style={{ fontSize: 'clamp(2rem, 4vw, 2.8rem)', fontWeight: 800, letterSpacing: '-0.04em', color: '#fff', lineHeight: 1.1, marginBottom: 16 }}>
                 Your billing should be<br />the last thing you worry about.
@@ -292,7 +292,7 @@ const SocialProofSection = () => {
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 12, alignItems: 'stretch', minWidth: 200 }}>
               
-              <Link href="/contactsalesqualitybilling" style={{
+              <Link href="/contactsalestallyanceglobal" style={{
                 padding: '12px 28px',
                 background: 'transparent',
                 color: 'rgba(255,255,255,0.7)',

@@ -1,5 +1,7 @@
 'use client'
 import Link from 'next/link'
+import Image from 'next/image'
+import brandLogo from '../assests/tallyanceglobal-logo.png'
 
 export default function PrivacyPolicy() {
   return (
@@ -16,18 +18,16 @@ export default function PrivacyPolicy() {
         <Link href="/" style={{
           display: 'flex', alignItems: 'center', gap: 8, textDecoration: 'none',
         }}>
-          <div style={{
-            width: 26, height: 26, borderRadius: 6,
-            background: 'linear-gradient(135deg,#1a5c4e,#2a9d8a)',
-            display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontWeight: 900, fontSize: 10, color: '#fff',
-          }}>QB</div>
-          <span style={{ fontWeight: 700, fontSize: '0.88rem', color: '#0d0f1a', letterSpacing: '-0.02em' }}>
-            Quality<span style={{ color: '#1a5c4e' }}>Billing</span>
-          </span>
+          <Image
+            src={brandLogo}
+            alt="Tallyance Global"
+            height={32}
+            style={{ width: 'auto', height: 32 }}
+            priority
+          />
         </Link>
         <Link href="/" style={{
-          fontSize: '0.78rem', fontWeight: 600, color: '#1a5c4e',
+          fontSize: '0.78rem', fontWeight: 600, color: '#002a6e',
           textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 5,
         }}>← Back to Home</Link>
       </nav>
@@ -38,11 +38,11 @@ export default function PrivacyPolicy() {
         <div style={{ marginBottom: 40 }}>
           <div style={{
             fontSize: '0.68rem', fontWeight: 700, letterSpacing: '0.1em',
-            textTransform: 'uppercase', color: '#1a5c4e', marginBottom: 10,
+            textTransform: 'uppercase', color: '#002a6e', marginBottom: 10,
           }}>Legal</div>
           <h1 style={{
             fontSize: 'clamp(2rem,5vw,2.8rem)', fontWeight: 800,
-            letterSpacing: '-0.04em', color: '#0d0f1a', lineHeight: 1.1, marginBottom: 14,
+            letterSpacing: '-0.04em', color: '#0a1a3a', lineHeight: 1.1, marginBottom: 14,
           }}>Privacy Policy</h1>
           <p style={{ fontSize: '0.85rem', color: '#9ca3af' }}>
             Last updated: {new Date().toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' })}
@@ -90,7 +90,7 @@ All third-party service providers are contractually bound to process your data o
             },
             {
               title: '7. Your Rights',
-              body: `Depending on your jurisdiction, you may have the right to access, correct, delete, or port your personal data. For GDPR residents, you may also restrict or object to certain processing. To exercise your rights, contact us at qqualitybilling@gmail.com.`,
+              body: `Depending on your jurisdiction, you may have the right to access, correct, delete, or port your personal data. For GDPR residents, you may also restrict or object to certain processing. To exercise your rights, contact us at info@tallyanceglobal.com.`,
             },
             {
               title: '8. International Transfers',
@@ -98,12 +98,12 @@ All third-party service providers are contractually bound to process your data o
             },
             {
               title: '9. Contact Us',
-              body: `For any privacy-related queries:\n\nEmail: qqualitybilling@gmail.com\nPhone: +91 86883 49726`,
+              body: `For any privacy-related queries:\n\nEmail: info@tallyanceglobal.com\nPhone: +91 86883 49726`,
             },
           ].map((s) => (
             <div key={s.title}>
               <h2 style={{
-                fontSize: '1rem', fontWeight: 700, color: '#0d0f1a',
+                fontSize: '1rem', fontWeight: 700, color: '#0a1a3a',
                 letterSpacing: '-0.02em', marginBottom: 10,
               }}>{s.title}</h2>
               <p style={{ fontSize: '0.875rem', color: '#4b5563', lineHeight: 1.75, whiteSpace: 'pre-line' }}>

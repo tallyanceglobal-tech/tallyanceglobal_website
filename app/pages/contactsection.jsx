@@ -75,7 +75,7 @@ const ContactSection = () => {
     padding: '11px 14px',
     fontSize: '0.83rem',
     fontFamily: "'Inter', sans-serif",
-    color: '#0d0f1a',
+    color: '#0a1a3a',
     background: '#f9fafb',
     border: '1px solid #e5e7eb',
     borderRadius: '9px',
@@ -84,8 +84,8 @@ const ContactSection = () => {
   }
 
   const focusStyle = (e) => {
-    e.target.style.borderColor = '#1a5c4e'
-    e.target.style.boxShadow = '0 0 0 3px rgba(26,92,78,0.08)'
+    e.target.style.borderColor = '#002a6e'
+    e.target.style.boxShadow = '0 0 0 3px rgba(0,42,110,0.08)'
     e.target.style.background = '#fff'
   }
   const blurStyle = (e) => {
@@ -126,9 +126,9 @@ const ContactSection = () => {
           <div style={{
             display: 'inline-flex', alignItems: 'center', gap: 6,
             fontSize: '0.67rem', fontWeight: 700, letterSpacing: '0.1em',
-            textTransform: 'uppercase', color: '#1a5c4e', marginBottom: 14,
+            textTransform: 'uppercase', color: '#002a6e', marginBottom: 14,
           }}>
-            <span style={{ width: 16, height: 2, background: '#1a5c4e', borderRadius: 2, display: 'inline-block' }} />
+            <span style={{ width: 16, height: 2, background: '#002a6e', borderRadius: 2, display: 'inline-block' }} />
             Get In Touch
           </div>
 
@@ -137,7 +137,7 @@ const ContactSection = () => {
             fontWeight: 800,
             letterSpacing: '-0.04em',
             lineHeight: 1.08,
-            color: '#0d0f1a',
+            color: '#0a1a3a',
             marginBottom: 14,
           }}>
             Let's talk<br />
@@ -167,8 +167,8 @@ const ContactSection = () => {
                 cursor: 'pointer',
               }}
               onMouseEnter={e => {
-                e.currentTarget.style.borderColor = 'rgba(26,92,78,0.25)'
-                e.currentTarget.style.boxShadow = '0 4px 18px rgba(26,92,78,0.07)'
+                e.currentTarget.style.borderColor = 'rgba(0,42,110,0.25)'
+                e.currentTarget.style.boxShadow = '0 4px 18px rgba(0,42,110,0.07)'
               }}
               onMouseLeave={e => {
                 e.currentTarget.style.borderColor = '#e5e7eb'
@@ -177,9 +177,9 @@ const ContactSection = () => {
             >
               <div style={{
                 width: 38, height: 38, borderRadius: 9, flexShrink: 0,
-                background: '#f0f9f5', border: '1px solid rgba(26,92,78,0.12)',
+                background: '#eef3fb', border: '1px solid rgba(0,42,110,0.12)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                color: '#1a5c4e',
+                color: '#002a6e',
               }}>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.93 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.84 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l.98-.98a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
@@ -189,7 +189,7 @@ const ContactSection = () => {
                 <div style={{ fontSize: '0.65rem', fontWeight: 600, color: '#9ca3af', letterSpacing: '0.04em', marginBottom: 2 }}>
                   Call Us
                 </div>
-                <div style={{ fontSize: '0.83rem', fontWeight: 600, color: '#0d0f1a', letterSpacing: '-0.01em' }}>
+                <div style={{ fontSize: '0.83rem', fontWeight: 600, color: '#0a1a3a', letterSpacing: '-0.01em' }}>
                   +91 86883 49726
                 </div>
               </div>
@@ -197,7 +197,7 @@ const ContactSection = () => {
 
             {/* Email */}
             <a
-              href="mailto:qqualitybilling@gmail.com"
+              href="mailto:info@tallyanceglobal.com"
               style={{
                 display: 'flex', alignItems: 'center', gap: 14,
                 textDecoration: 'none', padding: '12px 14px',
@@ -207,8 +207,8 @@ const ContactSection = () => {
                 cursor: 'pointer',
               }}
               onMouseEnter={e => {
-                e.currentTarget.style.borderColor = 'rgba(26,92,78,0.25)'
-                e.currentTarget.style.boxShadow = '0 4px 18px rgba(26,92,78,0.07)'
+                e.currentTarget.style.borderColor = 'rgba(0,42,110,0.25)'
+                e.currentTarget.style.boxShadow = '0 4px 18px rgba(0,42,110,0.07)'
               }}
               onMouseLeave={e => {
                 e.currentTarget.style.borderColor = '#e5e7eb'
@@ -217,9 +217,9 @@ const ContactSection = () => {
             >
               <div style={{
                 width: 38, height: 38, borderRadius: 9, flexShrink: 0,
-                background: '#f0f9f5', border: '1px solid rgba(26,92,78,0.12)',
+                background: '#eef3fb', border: '1px solid rgba(0,42,110,0.12)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                color: '#1a5c4e',
+                color: '#002a6e',
               }}>
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                   <rect x="2" y="4" width="20" height="16" rx="2"/>
@@ -230,8 +230,8 @@ const ContactSection = () => {
                 <div style={{ fontSize: '0.65rem', fontWeight: 600, color: '#9ca3af', letterSpacing: '0.04em', marginBottom: 2 }}>
                   Email
                 </div>
-                <div style={{ fontSize: '0.83rem', fontWeight: 600, color: '#0d0f1a', letterSpacing: '-0.01em' }}>
-                  qqualitybilling@gmail.com
+                <div style={{ fontSize: '0.83rem', fontWeight: 600, color: '#0a1a3a', letterSpacing: '-0.01em' }}>
+                  info@tallyanceglobal.com
                 </div>
               </div>
             </a>
@@ -249,8 +249,8 @@ const ContactSection = () => {
               cursor: 'pointer',
             }}
             onMouseEnter={e => {
-              e.currentTarget.style.borderColor = 'rgba(26,92,78,0.25)'
-              e.currentTarget.style.boxShadow = '0 4px 18px rgba(26,92,78,0.07)'
+              e.currentTarget.style.borderColor = 'rgba(0,42,110,0.25)'
+              e.currentTarget.style.boxShadow = '0 4px 18px rgba(0,42,110,0.07)'
             }}
             onMouseLeave={e => {
               e.currentTarget.style.borderColor = '#e5e7eb'
@@ -259,9 +259,9 @@ const ContactSection = () => {
           >
             <div style={{
               width: 38, height: 38, borderRadius: 9, flexShrink: 0,
-              background: '#f0f9f5', border: '1px solid rgba(26,92,78,0.12)',
+              background: '#eef3fb', border: '1px solid rgba(0,42,110,0.12)',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
-              color: '#1a5c4e',
+              color: '#002a6e',
             }}>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
@@ -272,7 +272,7 @@ const ContactSection = () => {
               <div style={{ fontSize: '0.65rem', fontWeight: 600, color: '#9ca3af', letterSpacing: '0.04em', marginBottom: 2 }}>
                 Office
               </div>
-              <div style={{ fontSize: '0.83rem', fontWeight: 600, color: '#0d0f1a', letterSpacing: '-0.01em' }}>
+              <div style={{ fontSize: '0.83rem', fontWeight: 600, color: '#0a1a3a', letterSpacing: '-0.01em' }}>
                 Hyderabad, Telangana, India
               </div>
             </div>
@@ -302,7 +302,7 @@ const ContactSection = () => {
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 fontSize: 22,
               }}>✓</div>
-              <div style={{ fontWeight: 700, fontSize: '1.05rem', color: '#0d0f1a', letterSpacing: '-0.02em' }}>
+              <div style={{ fontWeight: 700, fontSize: '1.05rem', color: '#0a1a3a', letterSpacing: '-0.02em' }}>
                 Message sent successfully!
               </div>
               <div style={{ fontSize: '0.82rem', color: '#6b7280', maxWidth: 260, lineHeight: 1.6 }}>
@@ -378,10 +378,10 @@ const ContactSection = () => {
                   type="checkbox"
                   checked={acceptedTerms}
                   onChange={(e) => setAcceptedTerms(e.target.checked)}
-                  style={{ marginTop: 3, accentColor: '#1a5c4e', width: 16, height: 16 }}
+                  style={{ marginTop: 3, accentColor: '#002a6e', width: 16, height: 16 }}
                 />
                 <label style={{ fontSize: '0.76rem', color: '#6b7280', lineHeight: 1.5, cursor: 'pointer', userSelect: 'none' }}>
-                  I accept the <span style={{color: '#1a5c4e', textDecoration: 'underline'}}>Terms and Conditions</span> and consent to receive a response regarding my inquiry.
+                  I accept the <span style={{color: '#002a6e', textDecoration: 'underline'}}>Terms and Conditions</span> and consent to receive a response regarding my inquiry.
                 </label>
               </div>
 
@@ -390,7 +390,7 @@ const ContactSection = () => {
                 disabled={sending || !acceptedTerms}
                 style={{
                   width: '100%', padding: '13px',
-                  background: sending ? '#2a7a6a' : (acceptedTerms ? '#0d2b24' : '#9ca3af'),
+                  background: sending ? '#1f4f9c' : (acceptedTerms ? '#001a45' : '#9ca3af'),
                   color: '#fff', border: 'none', borderRadius: 10,
                   fontSize: '0.87rem', fontWeight: 700,
                   fontFamily: "'Inter', sans-serif",
@@ -400,8 +400,8 @@ const ContactSection = () => {
                   display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 8,
                   marginTop: 6,
                 }}
-                onMouseEnter={e => { if (!sending && acceptedTerms) e.currentTarget.style.background = '#163d32' }}
-                onMouseLeave={e => { if (!sending && acceptedTerms) e.currentTarget.style.background = '#0d2b24' }}
+                onMouseEnter={e => { if (!sending && acceptedTerms) e.currentTarget.style.background = '#001f52' }}
+                onMouseLeave={e => { if (!sending && acceptedTerms) e.currentTarget.style.background = '#001a45' }}
               >
                 {sending ? (
                   <>
