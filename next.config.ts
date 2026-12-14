@@ -8,6 +8,10 @@
 
 const nextConfig = {
   output: 'export',
+  images: {
+    // static export has no image-optimization server; serve images as-is
+    unoptimized: true,
+  },
 };
 
 module.exports = nextConfig;
