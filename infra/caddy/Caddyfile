@@ -4,12 +4,7 @@
 tallyanceglobal.com {
 	encode gzip
 
-	# Backend API on the same domain (used by the /loginpage app)
-	handle /api/* {
-		reverse_proxy ms-settings:7070
-	}
-
-	# UI_Settings app
+	# UI_Settings app (calls the backend on api.tallyanceglobal.com)
 	redir /loginpage /loginpage/ 308
 	handle_path /loginpage/* {
 		reverse_proxy ui-settings:80
