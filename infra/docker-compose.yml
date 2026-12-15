@@ -1,0 +1,27 @@
+# Caddy reverse proxy (ports 80/443) for the VPS.
+#   cd /opt/tallyance/website/infra && docker compose up -d
+name: infra
+
+services:
+  caddy:
+    image: caddy:2
+    container_name: caddy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    restart: unless-stopped
+    networks:
+      - tallyance
+
+volumes:
+  caddy-data:
+  caddy-config:
+
+networks:
+  tallyance:
+    external: true

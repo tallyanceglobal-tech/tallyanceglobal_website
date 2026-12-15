@@ -1,0 +1,11 @@
+# Caddy: HTTPS for every site on the VPS (certificates are issued and renewed automatically).
+# After editing: docker exec caddy caddy reload --config /etc/caddy/Caddyfile
+
+tallyanceglobal.com {
+    encode gzip
+    reverse_proxy tallyance-website:80
+}
+
+www.tallyanceglobal.com {
+    redir https://tallyanceglobal.com{uri} permanent
+}
