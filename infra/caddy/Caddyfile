@@ -3,7 +3,22 @@
 
 tallyanceglobal.com {
 	encode gzip
-	reverse_proxy tallyance-website:80
+
+	# Backend API on the same domain (used by the /loginpage app)
+	handle /api/* {
+		reverse_proxy ms-settings:7070
+	}
+
+	# UI_Settings app
+	redir /loginpage /loginpage/ 308
+	handle_path /loginpage/* {
+		reverse_proxy ui-settings:80
+	}
+
+	# Everything else: the company website
+	handle {
+		reverse_proxy tallyance-website:80
+	}
 }
 
 www.tallyanceglobal.com {
