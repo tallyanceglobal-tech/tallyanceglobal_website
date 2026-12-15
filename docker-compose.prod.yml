@@ -1,0 +1,16 @@
+# Production: run on the VPS with
+#   docker compose -f docker-compose.prod.yml up -d --build
+name: tallyance-website
+
+services:
+  website:
+    build: .
+    image: tallyance-website:latest
+    container_name: tallyance-website
+    restart: unless-stopped
+    networks:
+      - tallyance
+
+networks:
+  tallyance:
+    external: true
