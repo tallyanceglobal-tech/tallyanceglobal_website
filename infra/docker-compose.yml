@@ -1,5 +1,7 @@
-# Caddy reverse proxy (ports 80/443) for the VPS.
-#   cd /opt/tallyance/website/infra && docker compose up -d
+# Caddy (HTTPS, ports 80/443) + Jenkins (deploys) for the VPS.
+#   cd /opt/tallyance/website/infra
+#   echo "DOCKER_GID=$(stat -c %g /var/run/docker.sock)" > .env   (once)
+#   docker compose up -d --build
 name: infra
 
 services:
@@ -18,9 +20,26 @@ services:
     networks:
       - tallyance
 
+  jenkins:
+    build: ./jenkins
+    image: tallyance-jenkins:latest
+    container_name: jenkins
+    group_add:
+      - "${DOCKER_GID:-999}"
+    environment:
+      JAVA_OPTS: "-Xmx1g -Duser.timezone=Asia/Kolkata"
+    volumes:
+      - jenkins-home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /opt/tallyance/env:/opt/tallyance/env:ro
+    restart: unless-stopped
+    networks:
+      - tallyance
+
 volumes:
   caddy-data:
   caddy-config:
+  jenkins-home:
 
 networks:
   tallyance:

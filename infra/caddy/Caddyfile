@@ -25,3 +25,8 @@ api.tallyanceglobal.com {
 	encode gzip
 	reverse_proxy ms-settings:7070
 }
+
+# Jenkins (deploys)
+jenkins.tallyanceglobal.com {
+	reverse_proxy jenkins:8080
+}
